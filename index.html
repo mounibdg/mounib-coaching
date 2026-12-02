@@ -1,1192 +1,225 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" dir="ltr">
 <head>
-<!-- Google tag (gtag.js) -->
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
-</script>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Personalized 1-on-1 physique coaching with Coach Mounib Daghfous. Training, nutrition, and progress accountability." />
-<meta name="theme-color" content="#0d0d0d" />
-<title>Mounib Coaching | High-Intensity Physique Transformation</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-<script>
-window.tailwind = window.tailwind || {};
-tailwind.config = {darkMode:'class',theme:{extend:{colors:{obsidian:'#0d0d0d',surface:'#171717',surfaceLight:'#262626',amberGlow:'#f59e0b',amberHover:'#d97706'},fontFamily:{sans:['Inter','sans-serif'],heading:['Montserrat','sans-serif']},boxShadow:{'amber-glow':'0 0 25px rgba(245, 158, 11, 0.25)','amber-glow-lg':'0 0 40px rgba(245, 158, 11, 0.4)'}}}}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mounib Coaching | High-Intensity Physique Coaching</title>
+<meta name="description" content="1-on-1 online physique coaching with Coach Mounib Daghfous: training, nutrition and weekly accountability.">
+<meta name="theme-color" content="#0b0b0a">
+<meta property="og:title" content="Mounib Coaching | High-Intensity Physique Coaching">
+<meta property="og:description" content="1-on-1 online physique coaching with Coach Mounib Daghfous.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b0b0a'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle'%3E%F0%9F%8F%8B%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WMXN074699"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('js',new Date());gtag('config','G-WMXN074699');document.documentElement.classList.add('js')</script>
 <style>
-body{background-color:#0d0d0d;color:#f3f4f6}
-.glass-card{background:rgba(23,23,23,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08)}
-.glass-card-amber{background:rgba(23,23,23,.85);backdrop-filter:blur(12px);border:1px solid rgba(245,158,11,.3)}
-.custom-scrollbar::-webkit-scrollbar{width:8px}.custom-scrollbar::-webkit-scrollbar-track{background:#0d0d0d}
-.custom-scrollbar::-webkit-scrollbar-thumb{background:#262626;border-radius:4px}.custom-scrollbar::-webkit-scrollbar-thumb:hover{background:#f59e0b}
-html{scroll-behavior:smooth}
-.glass-card,.glass-card-amber{transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s ease,border-color .4s ease,background-color .4s ease}
-.glass-card:hover,.glass-card-amber:hover{transform:translateY(-4px)}
-.motion-reveal{opacity:0;transform:translate3d(0,28px,0) scale(.985);transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);will-change:opacity,transform}
-.motion-reveal.is-visible{opacity:1;transform:translate3d(0,0,0) scale(1)}
-.motion-reveal[data-motion-delay="1"]{transition-delay:90ms}.motion-reveal[data-motion-delay="2"]{transition-delay:180ms}.motion-reveal[data-motion-delay="3"]{transition-delay:270ms}.motion-reveal[data-motion-delay="4"]{transition-delay:360ms}
-#app-modal,#bank-modal{transition:opacity .38s cubic-bezier(.2,.8,.2,1),backdrop-filter .38s ease}
-#app-modal>div,#bank-modal>div{opacity:0;transform:translate3d(0,24px,0) scale(.96);transition:opacity .42s cubic-bezier(.16,1,.3,1),transform .55s cubic-bezier(.16,1,.3,1)}
-#app-modal.modal-visible>div,#bank-modal.modal-visible>div{opacity:1;transform:translate3d(0,0,0) scale(1)}
-#mobile-menu{transform-origin:top}
-#mobile-menu.menu-animating{animation:menuDrop .38s cubic-bezier(.16,1,.3,1) both}
-@keyframes menuDrop{from{opacity:0;transform:translateY(-10px) scaleY(.96)}to{opacity:1;transform:translateY(0) scaleY(1)}}
-#toast{transition:transform .45s cubic-bezier(.16,1,.3,1),opacity .3s ease}
-button,a{-webkit-tap-highlight-color:transparent}button:active,a:active{transform:scale(.98)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.motion-reveal{opacity:1;transform:none}}
-</style>
-<meta name="color-scheme" content="dark" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Mounib Coaching | High-Intensity Physique Transformation" />
-<meta property="og:description" content="Personalized 1-on-1 physique coaching with Coach Mounib Daghfous. Training, nutrition, and progress accountability." />
-<meta name="twitter:card" content="summary" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d0d0d'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle'%3E%F0%9F%8F%8B%3C/text%3E%3C/svg%3E" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Mounib Coaching","description":"Personalized 1-on-1 online physique coaching: training, nutrition and weekly accountability.","founder":{"@type":"Person","name":"Mounib Daghfous"},"address":{"@type":"PostalAddress","addressLocality":"Istanbul","addressCountry":"TR"},"areaServed":"Worldwide"}</script>
-
-<style id="fx-align">
-.fx-price{display:grid;grid-template-rows:2.75rem 1.75rem auto;align-content:start}
-.fx-price>*{margin-top:0!important}
-.fx-price>:nth-child(1){align-self:end}
-.fx-price>:nth-child(2){align-self:center;flex-wrap:nowrap;white-space:nowrap}
-.fx-price>:nth-child(3){margin-top:.5rem!important;display:block}
-#programs [data-i18n$="_title"],#programs [data-i18n=card1_title]{line-height:1.3}
-@media (min-width:768px){#programs .grid>div h3{min-height:3.4rem}#programs .grid>div h3+p{min-height:1rem}}
+*{box-sizing:border-box;margin:0}
+:root{--bg:#0b0b0a;--ink:#f4efe6;--mut:#a39d90;--a:#ffb020;--a2:#ff6a1a;--c:#151513;--l:rgba(255,255,255,.1);--d:'Anton',Impact,sans-serif}
+[dir=rtl]{--d:'Cairo',Tahoma,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden;padding-bottom:80px}
+[dir=rtl] body{font-family:Cairo,Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.95rem 1.6rem;border-radius:99px;border:0;background:linear-gradient(135deg,var(--a),var(--a2));color:#140b00;font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:transform .25s,box-shadow .25s;box-shadow:0 10px 30px -10px rgba(255,130,20,.7)}
+[dir=rtl] .btn{letter-spacing:0}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--l);box-shadow:none}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,11,10,.82);border-bottom:1px solid var(--l)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 1.25rem Inter;letter-spacing:.16em}.logo b{color:var(--a)}
+nav{display:none;gap:1.8rem;font-size:.85rem;color:var(--mut)}nav a:hover{color:var(--a)}
+.lg{display:flex;border:1px solid var(--l);border-radius:99px;padding:3px}
+.lg button{background:none;border:0;padding:.3rem .7rem;border-radius:99px;font-size:.72rem;font-weight:800;color:var(--mut);cursor:pointer}
+.lg button.on{background:var(--a);color:#140b00}
+.hero{position:relative;padding:64px 0 48px;overflow:hidden}
+.hero:before{content:"";position:absolute;top:-15%;inset-inline-end:-25%;width:75vw;height:75vw;max-width:720px;max-height:720px;background:radial-gradient(circle,rgba(255,150,20,.3),transparent 65%);animation:fl 12s ease-in-out infinite;pointer-events:none}
+@keyframes fl{50%{transform:translate(-6%,8%)}}
+.k{display:inline-block;color:var(--a);font-weight:800;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem}
+[dir=rtl] .k{letter-spacing:0}
+h1{position:relative;font:400 clamp(3rem,14vw,8.5rem)/.92 var(--d);text-transform:uppercase}
+h1 em{font-style:normal;display:block}
+h1 span{display:block;color:transparent;-webkit-text-stroke:2px var(--a)}
+[dir=rtl] h1{line-height:1.2;font-weight:800}
+.sub{position:relative;max-width:560px;margin:1.5rem 0 2rem;color:var(--mut);font-size:1.05rem}
+.cta{position:relative;display:flex;flex-wrap:wrap;gap:12px}
+.sts{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:3rem}
+.st{border-top:2px solid var(--a);padding-top:.7rem}
+.st b{display:block;font:400 clamp(1.8rem,6vw,2.8rem)/1 var(--d)}
+[dir=rtl] .st b{direction:ltr;text-align:right}
+.st span{font-size:.72rem;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.mq{direction:ltr;overflow:hidden;white-space:nowrap;background:#100f0d;border-block:1px solid var(--l)}
+.mq div{display:inline-block;padding:14px 0;font:400 1.3rem var(--d);letter-spacing:.12em;color:var(--mut);animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:72px 0}
+h2{font:400 clamp(2.2rem,8vw,4rem)/1.05 var(--d);text-transform:uppercase;margin-bottom:1.6rem}
+[dir=rtl] h2{font-weight:800;line-height:1.3}
+.beta{display:grid;gap:18px;align-items:center;padding:28px;border-radius:26px;border:2px solid transparent;background:linear-gradient(#141210,#141210) padding-box,linear-gradient(135deg,var(--a),#fde68a,var(--a2)) border-box}
+.beta h3{font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--d);text-transform:uppercase;margin:.4rem 0}
+[dir=rtl] .beta h3{font-weight:800}
+.beta p{color:var(--mut)}
+.pg{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{display:flex;flex-direction:column;gap:12px;padding:26px;background:var(--c);border:1px solid var(--l);border-radius:22px;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);border-color:var(--a)}
+.num{font:400 4rem/1 var(--d);color:transparent;-webkit-text-stroke:1px rgba(255,176,32,.6)}
+.dur{font-size:.7rem;font-weight:800;letter-spacing:.14em;color:var(--a);text-transform:uppercase}
+.card h3{font:400 1.9rem/1.1 var(--d);text-transform:uppercase}
+.card p{color:var(--mut);font-size:.92rem;flex:1}.ask{opacity:.65;font-size:.78rem}
+.inc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;align-items:center}
+.inc span{border:1px solid var(--l);border-radius:99px;padding:.45rem 1rem;font-size:.85rem}
+.inc span+span:before{content:"✓ ";color:var(--a)}
+.box{background:var(--c);border:1px solid var(--l);border-radius:24px;padding:24px}
+.fl{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+[dir=rtl] label{letter-spacing:0}
+label b{color:var(--a);float:inline-end}
+input,select,textarea{width:100%;margin-top:.35rem;background:#1c1b18;border:1px solid var(--l);border-radius:12px;padding:.75rem .9rem;color:var(--ink);font-size:.95rem}
+input[type=range]{padding:0;accent-color:var(--a);background:none;border:0}
+input[type=checkbox]{width:auto;margin:.2rem 0 0}
+.gb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:.35rem}
+.gb button{padding:.7rem;border-radius:12px;border:1px solid var(--l);background:#1c1b18;color:var(--mut);font-weight:800;cursor:pointer}
+.gb button.on{border-color:var(--a);color:var(--ink);background:rgba(255,176,32,.12)}
+.rs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0}
+.rs div{background:#1c1b18;border-radius:16px;padding:14px;text-align:center}
+.rs div:nth-child(2){background:rgba(255,176,32,.14);border:1px solid rgba(255,176,32,.4)}
+.rs b{display:block;font:400 1.7rem/1.2 var(--d);direction:ltr}.rs small{font-size:.68rem;color:var(--mut);text-transform:uppercase}
+details{background:var(--c);border:1px solid var(--l);border-radius:16px;margin-bottom:10px;padding:0 20px}
+summary{cursor:pointer;padding:18px 0;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--a);font-size:1.4rem;line-height:1}
+details[open] summary:after{content:"–"}details p{color:var(--mut);padding-bottom:18px}
+.pay{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.ib{direction:ltr;font-family:monospace;color:var(--a);margin:12px 0;word-break:break-all}
+footer{padding:40px 0;border-top:1px solid var(--l);color:var(--mut);font-size:.75rem;text-align:center}footer p{max-width:640px;margin:.5rem auto}
+.sb{position:fixed;inset:auto 0 0;z-index:30;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,10,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--l)}
+.sb .btn{flex:1;padding:.8rem}
+#ck{position:fixed;inset-inline:12px;bottom:84px;z-index:40;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;background:#171614;border:1px solid var(--a);border-radius:14px;padding:12px;font-size:.8rem}
+#ck[hidden]{display:none}#ck button{padding:.4rem .9rem;border-radius:9px;border:0;font-weight:800;cursor:pointer;background:var(--a);color:#140b00}#ck button+button{background:#2a2825;color:var(--ink)}
+dialog{margin:auto;width:min(520px,94vw);max-height:92vh;padding:24px;border:1px solid var(--a);border-radius:22px;background:#12110f;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
+dialog form{display:grid;gap:14px}dialog h2{font-size:2rem;margin:0}.two{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.ok{display:flex;gap:10px;font-size:.78rem;color:var(--mut);text-transform:none;letter-spacing:0;font-weight:400}
+.js .r{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.16,1,.3,1)}.js .r.v{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@media(min-width:860px){nav{display:flex}.sb{display:none}body{padding-bottom:0}#ck{bottom:12px;inset-inline:auto 12px;max-width:420px}.beta{grid-template-columns:1.4fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
 </style>
 </head>
-<body class="font-sans antialiased selection:bg-amberGlow selection:text-black custom-scrollbar">
-<div id="toast" class="fixed top-24 right-5 z-50 transform translate-x-full transition-transform duration-300 ease-in-out max-w-md"><div class="glass-card-amber p-4 rounded-xl shadow-amber-glow flex items-center gap-3 text-white"><i id="toast-icon" class="fas fa-info-circle text-amberGlow text-xl"></i><span id="toast-message" class="text-sm font-medium">Notification message</span></div></div>
-<a href="#programs" id="fx-ribbon" class="fx-ribbon"><span class="fx-dot"></span><span data-i18n="discount_ribbon">25% off your first payment on every coaching offer</span><i class="fas fa-arrow-right"></i></a>
-<header class="sticky top-0 z-40 w-full glass-card border-b border-white/10">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-<a href="#" class="flex items-center gap-3 group"><div class="w-10 h-10 rounded-xl bg-amberGlow/20 border border-amberGlow/50 flex items-center justify-center group-hover:scale-105 transition-transform"><i class="fas fa-dumbbell text-amberGlow text-lg"></i></div><div><span class="font-heading font-black text-xl tracking-wider text-white">MOUNIB<span class="text-amberGlow">.</span></span><span class="block text-[10px] tracking-widest text-gray-400 font-semibold uppercase" data-i18n="tagline">Physique Coaching</span></div></a>
-<nav class="hidden md:flex items-center gap-8"><a href="#programs" class="text-sm font-medium text-gray-300 hover:text-amberGlow transition-colors" data-i18n="nav_programs">Programs</a>
-<a href="#calculator" class="text-sm font-medium text-gray-300 hover:text-amberGlow transition-colors" data-i18n="nav_calculator">Macro Calculator</a>
-<a href="#payment" class="text-sm font-medium text-gray-300 hover:text-amberGlow transition-colors" data-i18n="nav_payment">Payment Options</a>
-<a href="#faq" class="text-sm font-medium text-gray-300 hover:text-amberGlow transition-colors" data-i18n="nav_faq">FAQ</a></nav>
-<div class="hidden md:flex items-center gap-4">
-<div class="flex items-center bg-surface border border-white/10 rounded-xl p-1 gap-1 text-xs font-bold"><button onclick="setLanguage('en')" id="lang-btn-en" class="px-2.5 py-1 rounded-lg text-amberGlow bg-amberGlow/10 transition-colors">EN</button><button onclick="setLanguage('fr')" id="lang-btn-fr" class="px-2.5 py-1 rounded-lg text-gray-400 hover:text-white transition-colors">FR</button><button onclick="setLanguage('ar')" id="lang-btn-ar" class="px-2.5 py-1 rounded-lg text-gray-400 hover:text-white transition-colors">AR</button></div>
-<button onclick="openModal()" class="px-5 py-2.5 rounded-xl bg-amberGlow text-obsidian font-heading font-bold text-sm tracking-wide hover:bg-amberHover transition-all shadow-amber-glow hover:shadow-amber-glow-lg active:scale-95" data-i18n="btn_apply_now">APPLY NOW 🔥</button></div>
-<div class="flex md:hidden items-center gap-3">
-<div class="flex items-center bg-surface border border-white/10 rounded-xl p-1 text-[11px] font-bold"><button onclick="setLanguage('en')" id="lang-btn-mob-en" class="px-2 py-0.5 rounded text-amberGlow bg-amberGlow/10">EN</button><button onclick="setLanguage('fr')" id="lang-btn-mob-fr" class="px-2 py-0.5 rounded text-gray-400">FR</button><button onclick="setLanguage('ar')" id="lang-btn-mob-ar" class="px-2 py-0.5 rounded text-gray-400">AR</button></div>
-<button type="button" id="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false" class="p-2 text-gray-300 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-amberGlow rounded-lg"><i id="mobile-menu-icon" class="fas fa-bars text-xl"></i></button></div>
+<body>
+<header><div class="w hd"><a class="logo" href="#">MOUNIB<b>.</b></a>
+<nav><a href="#programs" data-i="nav1"></a><a href="#calc" data-i="nav2"></a><a href="#faq" data-i="nav3"></a></nav>
+<div class="lg"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">AR</button></div></div></header>
+
+<main>
+<div class="hero"><div class="w">
+<span class="k" data-i="k"></span>
+<h1><em data-i="h1"></em><span data-i="h2"></span></h1>
+<p class="sub" data-i="sub"></p>
+<div class="cta"><button class="btn" onclick="openApply(0)" data-i="apply"></button><a class="btn o" href="#calc" data-i="cta2"></a></div>
+<div class="sts"><div class="st"><b>100%</b><span data-i="s1"></span></div><div class="st"><b>24/7</b><span data-i="s2"></span></div><div class="st"><b>1-on-1</b><span data-i="s3"></span></div></div>
+</div></div>
+<div class="mq"><div><span data-i="tick"></span><span data-i="tick"></span><span data-i="tick"></span><span data-i="tick"></span></div></div>
+
+<section><div class="w"><div class="beta r"><div><span class="k" data-i="bt"></span><h3 data-i="bh"></h3><p data-i="bs"></p></div>
+<div><button class="btn" onclick="openApply(0)" data-i="bb"></button></div></div></div></section>
+
+<section id="programs" style="padding-top:8px"><div class="w"><h2 class="r" data-i="ph"></h2><div class="pg" id="pg"></div>
+<div class="inc r"><span data-i="ps" style="border:0"></span><span data-i="i1"></span><span data-i="i2"></span><span data-i="i3"></span><span data-i="i4"></span></div></div></section>
+
+<section id="calc" style="padding-top:8px"><div class="w"><h2 class="r" data-i="ch"></h2><div class="box r"><p style="color:var(--mut);margin-bottom:18px" data-i="cs"></p>
+<div class="fl">
+<div><label data-i="lgn"></label><div class="gb"><button type="button" data-g="male" class="on" data-i="gM"></button><button type="button" data-g="female" data-i="gF"></button></div></div>
+<div><label><span data-i="la"></span><b id="agv"></b></label><input type="range" id="ag" min="18" max="80" value="25"></div>
+<div><label><span data-i="lw"></span><b id="wtv"></b></label><input type="range" id="wt" min="40" max="200" value="75"></div>
+<div><label><span data-i="lh"></span><b id="htv"></b></label><input type="range" id="ht" min="140" max="220" value="178"></div>
+<div><label data-i="lg"></label><select id="gl"><option value="shred" data-i="g1"></option><option value="bulk" data-i="g2"></option><option value="recomp" data-i="g3" selected></option></select></div>
+<div><label data-i="lac"></label><select id="ac"><option value="1.2" data-i="ac1"></option><option value="1.375" data-i="ac2" selected></option><option value="1.55" data-i="ac3"></option></select></div>
 </div>
-<div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-obsidian/95 px-4 pt-4 pb-6 space-y-3"><a href="#programs" onclick="toggleMobileMenu(true)" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-surface hover:text-amberGlow" data-i18n="nav_programs">Programs</a>
-<a href="#calculator" onclick="toggleMobileMenu(true)" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-surface hover:text-amberGlow" data-i18n="nav_calculator">Macro Calculator</a>
-<a href="#payment" onclick="toggleMobileMenu(true)" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-surface hover:text-amberGlow" data-i18n="nav_payment">Payment Options</a>
-<a href="#faq" onclick="toggleMobileMenu(true)" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-surface hover:text-amberGlow" data-i18n="nav_faq">FAQ</a>
-<button onclick="toggleMobileMenu(true); openModal();" class="w-full mt-2 px-5 py-3 rounded-xl bg-amberGlow text-obsidian font-heading font-bold text-center tracking-wide shadow-amber-glow" data-i18n="btn_apply_now">APPLY NOW 🔥</button></div>
-</header>
-<section class="relative pt-12 pb-20 md:pt-24 md:pb-32 overflow-hidden">
-<div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-amberGlow/10 rounded-full blur-[140px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card border border-amberGlow/40 text-amberGlow text-xs font-semibold uppercase tracking-wider mb-8 shadow-amber-glow"><i class="fas fa-bolt"></i> <span data-i18n="hero_badge">High-Intensity Training & Recomposition</span></div>
-<h1 class="font-heading font-black text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white max-w-5xl mx-auto leading-tight sm:leading-none"><span data-i18n="hero_title_1">Transform Your Physique</span> <br /><span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amberGlow to-yellow-500" data-i18n="hero_title_2">Without Junk Volume.</span></h1>
-<p class="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto font-normal leading-relaxed" data-i18n="hero_subtitle">Personalized 1-on-1 coaching with Coach Mounib Daghfous, combining structured training, tailored nutrition guidance, and direct WhatsApp support.</p>
-<div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">
-<button onclick="openModal()" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-amberGlow text-obsidian font-heading font-extrabold text-base tracking-wide hover:bg-amberHover transition-all shadow-amber-glow hover:shadow-amber-glow-lg transform hover:-translate-y-0.5"><span data-i18n="btn_hero_apply">START 1-ON-1 COACHING</span> <i class="fas fa-arrow-right ml-2"></i></button>
-<a href="#calculator" class="w-full sm:w-auto px-8 py-4 rounded-xl glass-card text-white font-heading font-bold text-base hover:bg-surfaceLight transition-all border border-white/10"><span data-i18n="btn_hero_calc">Calculate Macros</span> <i class="fas fa-calculator ml-2 text-amberGlow"></i></a></div>
-<div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto"><div class="glass-card p-6 rounded-2xl border border-white/5"><span class="block font-heading font-extrabold text-3xl text-amberGlow">100%</span><span class="text-xs text-gray-400 uppercase tracking-wider font-semibold" data-i18n="stat_failure">Training to Failure</span></div>
-<div class="glass-card p-6 rounded-2xl border border-white/5"><span class="block font-heading font-extrabold text-3xl text-amberGlow">24/7</span><span class="text-xs text-gray-400 uppercase tracking-wider font-semibold" data-i18n="stat_access">Direct Access</span></div>
-<div class="glass-card p-6 rounded-2xl border border-white/5"><span class="block font-heading font-extrabold text-3xl text-amberGlow">1-on-1</span><span class="text-xs text-gray-400 uppercase tracking-wider font-semibold" data-i18n="stat_custom">Custom Protocols</span></div>
-<div class="glass-card p-6 rounded-2xl border border-white/5"><span class="block font-heading font-extrabold text-3xl text-amberGlow" data-i18n="stat_global">Global</span><span class="text-xs text-gray-400 uppercase tracking-wider font-semibold" data-i18n="stat_pricing">Clients Worldwide</span></div></div>
-</div></section>
-<section id="programs" class="py-20 relative bg-obsidian"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-3xl mx-auto mb-16"><h2 class="font-heading font-black text-3xl sm:text-5xl text-white tracking-tight"><span data-i18n="prog_sec_title_1">SCIENCE-BASED</span> <span class="text-amberGlow" data-i18n="prog_sec_title_2">OFFERS</span></h2>
-<p class="mt-4 text-gray-400 text-base sm:text-lg" data-i18n="prog_sec_subtitle">Select your protocol. Every package includes direct WhatsApp interaction, video exercise form audits, and custom progressive overload tracking.</p></div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><div class="glass-card rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-amberGlow/40 transition-all duration-300 relative group"><div><div class="flex justify-between items-start mb-4"><span class="px-3 py-1 rounded-full bg-white/10 text-gray-300 text-xs font-bold uppercase tracking-wider" data-i18n="badge_flexible">Most Flexible</span><i class="fas fa-calendar-alt text-amberGlow text-xl"></i></div>
-<h3 class="font-heading font-bold text-xl text-white" data-i18n="card1_title">Monthly VIP Subscription</h3><p class="text-xs text-gray-400 mt-1" data-i18n="card1_subtitle">Flexible Month-to-Month</p>
-<div class="my-6 fx-price"><div class="inline-flex px-3 py-1 rounded-full bg-amberGlow/15 border border-amberGlow/50 text-amberGlow text-xs font-black uppercase tracking-wide mb-3" data-i18n="discount_badge">25% OFF FIRST PAYMENT</div><div class="flex items-baseline gap-2"><del class="text-gray-500 text-lg">$75</del><span class="font-heading font-black text-4xl text-white">$56.25</span><span class="text-gray-400 text-sm" data-i18n="per_month">USD / month</span></div><div class="flex items-center gap-2 mt-1"><del class="text-gray-500 text-xs">₺3,750</del><span dir="ltr" class="text-xs text-amberGlow font-semibold">₺2,812.50 TRY / <span data-i18n="per_month_short">month</span></span></div><span class="block text-center leading-snug mt-3 px-3 py-2 rounded-xl bg-amberGlow/15 border border-amberGlow/60 text-amberGlow font-heading font-black text-sm shadow-amber-glow">🇹🇳 <span data-i18n="tn_label">Tunisia</span>: <del class="text-gray-400 font-normal">129 DT</del> <bdi dir="ltr">96.75 DT</bdi> · <span data-i18n="per_month_short">month</span></span><p class="text-xs text-gray-400 text-center mt-2" data-i18n="discount_first_only">25% discount applies to your first payment only.</p></div><ul class="space-y-3 mb-8 text-sm text-gray-300"><li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f1">Custom weekly workout & nutrition plan updates</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f2">24/7 direct WhatsApp access with Coach Mounib</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f3">Video execution & exercise form checks</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f4">Weekly check-in protocol & accountability</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f5">Ongoing macro & cardio adjustments</span></li></ul></div>
-<button onclick="selectProgram('Monthly VIP Subscription')" class="w-full py-3 rounded-xl bg-surfaceLight text-white font-heading font-bold text-sm tracking-wide hover:bg-amberGlow hover:text-obsidian transition-colors" data-i18n="btn_select">SELECT PROGRAM</button></div>
-<div class="glass-card-amber rounded-2xl p-6 flex flex-col justify-between relative shadow-amber-glow hover:shadow-amber-glow-lg transition-all duration-300 group"><div class="absolute -top-3 right-4 px-3 py-1 rounded-full bg-amberGlow text-obsidian text-xs font-black uppercase tracking-wider" data-i18n="badge_12week">12-Week Transformation</div><div><div class="flex justify-between items-start mb-4"><span class="text-amberGlow text-xs font-bold uppercase tracking-wider" data-i18n="card2_tag">Fat Loss Focus</span><i class="fas fa-fire text-amberGlow text-xl"></i></div>
-<h3 class="font-heading font-bold text-xl text-white" data-i18n="card2_title">The Shred Protocol</h3><p class="text-xs text-gray-400 mt-1" data-i18n="upfront_12w">12 Weeks Upfront</p>
-<div class="my-6 fx-price"><div class="inline-flex px-3 py-1 rounded-full bg-amberGlow/15 border border-amberGlow/50 text-amberGlow text-xs font-black uppercase tracking-wide mb-3" data-i18n="discount_badge">25% OFF FIRST PAYMENT</div><div class="flex items-baseline gap-2"><del class="text-gray-500 text-lg">$200</del><span class="font-heading font-black text-4xl text-white">$150</span><span class="text-gray-400 text-sm" data-i18n="upfront_text">USD Upfront</span></div>
-<div class="flex items-center gap-2 mt-1"><del class="text-gray-500 text-xs">₺10,000</del><span dir="ltr" class="text-xs text-amberGlow font-semibold">₺7,500 TRY</span></div><span class="block text-center leading-snug mt-3 px-3 py-2 rounded-xl bg-amberGlow/15 border border-amberGlow/60 text-amberGlow font-heading font-black text-sm shadow-amber-glow">🇹🇳 <span data-i18n="tn_label">Tunisia</span>: <del class="text-gray-400 font-normal">349 DT</del> <bdi dir="ltr">261.75 DT</bdi> · <span data-i18n="upfront_12w">12 Weeks Upfront</span></span><p class="text-xs text-gray-400 text-center mt-2" data-i18n="discount_first_only">25% discount applies to your first payment only.</p></div><ul class="space-y-3 mb-8 text-sm text-gray-300"><li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c2_f1">Comprehensive 12-Week fat loss roadmap</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c2_f2">Dynamic deficit macro structuring & refeeds</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c2_f3">Specialized High-Intensity (HIT) training</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c2_f4">Weekly photo, weight & biometric check-ins</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c2_f5">Evidence-informed supplement guidance and nutrition adjustments</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f2">24/7 direct WhatsApp access with Coach Mounib</span></li></ul></div>
-<button onclick="selectProgram('The Shred Protocol (12-Week)')" class="w-full py-3 rounded-xl bg-amberGlow text-obsidian font-heading font-black text-sm tracking-wide hover:bg-amberHover transition-colors shadow-amber-glow" data-i18n="btn_select">SELECT PROGRAM</button></div>
-<div class="glass-card rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-amberGlow/40 transition-all duration-300 relative group"><div><div class="flex justify-between items-start mb-4"><span class="px-3 py-1 rounded-full bg-white/10 text-gray-300 text-xs font-bold uppercase tracking-wider" data-i18n="card3_tag">12-Week Mass Build</span><i class="fas fa-cubes text-amberGlow text-xl"></i></div>
-<h3 class="font-heading font-bold text-xl text-white" data-i18n="card3_title">Lean Bulk Blueprint</h3><p class="text-xs text-gray-400 mt-1" data-i18n="upfront_12w">12 Weeks Upfront</p>
-<div class="my-6 fx-price"><div class="inline-flex px-3 py-1 rounded-full bg-amberGlow/15 border border-amberGlow/50 text-amberGlow text-xs font-black uppercase tracking-wide mb-3" data-i18n="discount_badge">25% OFF FIRST PAYMENT</div><div class="flex items-baseline gap-2"><del class="text-gray-500 text-lg">$200</del><span class="font-heading font-black text-4xl text-white">$150</span><span class="text-gray-400 text-sm" data-i18n="upfront_text">USD Upfront</span></div>
-<div class="flex items-center gap-2 mt-1"><del class="text-gray-500 text-xs">₺10,000</del><span dir="ltr" class="text-xs text-amberGlow font-semibold">₺7,500 TRY</span></div><span class="block text-center leading-snug mt-3 px-3 py-2 rounded-xl bg-amberGlow/15 border border-amberGlow/60 text-amberGlow font-heading font-black text-sm shadow-amber-glow">🇹🇳 <span data-i18n="tn_label">Tunisia</span>: <del class="text-gray-400 font-normal">349 DT</del> <bdi dir="ltr">261.75 DT</bdi> · <span data-i18n="upfront_12w">12 Weeks Upfront</span></span><p class="text-xs text-gray-400 text-center mt-2" data-i18n="discount_first_only">25% discount applies to your first payment only.</p></div><ul class="space-y-3 mb-8 text-sm text-gray-300"><li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c3_f1">Hypertrophy protocol targeting mechanical failure</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c3_f2">A tailored calorie surplus to support muscle growth while limiting unnecessary fat gain</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c3_f3">Progressive overload strength tracking</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c3_f4">Weekly execution reviews & form analysis</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c3_f5">Lagging body part specialization techniques</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f2">24/7 direct WhatsApp access with Coach Mounib</span></li></ul></div>
-<button onclick="selectProgram('Lean Bulk Blueprint (12-Week)')" class="w-full py-3 rounded-xl bg-surfaceLight text-white font-heading font-bold text-sm tracking-wide hover:bg-amberGlow hover:text-obsidian transition-colors" data-i18n="btn_select">SELECT PROGRAM</button></div>
-<div class="glass-card rounded-2xl p-6 flex flex-col justify-between border border-white/10 hover:border-amberGlow/40 transition-all duration-300 relative group"><div><div class="flex justify-between items-start mb-4"><span class="px-3 py-1 rounded-full bg-white/10 text-gray-300 text-xs font-bold uppercase tracking-wider" data-i18n="card4_tag">12-Week Recomp</span><i class="fas fa-sync text-amberGlow text-xl"></i></div>
-<h3 class="font-heading font-bold text-xl text-white" data-i18n="card4_title">Recomp & Maintain</h3><p class="text-xs text-gray-400 mt-1" data-i18n="upfront_12w">12 Weeks Upfront</p>
-<div class="my-6 fx-price"><div class="inline-flex px-3 py-1 rounded-full bg-amberGlow/15 border border-amberGlow/50 text-amberGlow text-xs font-black uppercase tracking-wide mb-3" data-i18n="discount_badge">25% OFF FIRST PAYMENT</div><div class="flex items-baseline gap-2"><del class="text-gray-500 text-lg">$200</del><span class="font-heading font-black text-4xl text-white">$150</span><span class="text-gray-400 text-sm" data-i18n="upfront_text">USD Upfront</span></div>
-<div class="flex items-center gap-2 mt-1"><del class="text-gray-500 text-xs">₺10,000</del><span dir="ltr" class="text-xs text-amberGlow font-semibold">₺7,500 TRY</span></div><span class="block text-center leading-snug mt-3 px-3 py-2 rounded-xl bg-amberGlow/15 border border-amberGlow/60 text-amberGlow font-heading font-black text-sm shadow-amber-glow">🇹🇳 <span data-i18n="tn_label">Tunisia</span>: <del class="text-gray-400 font-normal">349 DT</del> <bdi dir="ltr">261.75 DT</bdi> · <span data-i18n="upfront_12w">12 Weeks Upfront</span></span><p class="text-xs text-gray-400 text-center mt-2" data-i18n="discount_first_only">25% discount applies to your first payment only.</p></div><ul class="space-y-3 mb-8 text-sm text-gray-300"><li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c4_f1">Simultaneous fat loss & muscle growth protocol</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c4_f2">Maintenance-calorie planning and flexible macro adjustments</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c4_f3">Hybrid calisthenics & heavy resistance plan</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c4_f4">Sustainable lifestyle habit integration</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c4_f5">Weekly check-ins & progress adjustments</span></li>
-<li class="flex items-start gap-2"><i class="fas fa-check text-amberGlow mt-1 text-xs"></i><span data-i18n="c1_f2">24/7 direct WhatsApp access with Coach Mounib</span></li></ul></div>
-<button onclick="selectProgram('Recomp & Maintain (12-Week)')" class="w-full py-3 rounded-xl bg-surfaceLight text-white font-heading font-bold text-sm tracking-wide hover:bg-amberGlow hover:text-obsidian transition-colors" data-i18n="btn_select">SELECT PROGRAM</button></div></div></div></section>
-<section id="calculator" class="py-20 relative bg-surface/50 border-y border-white/5"><div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-12"><span class="text-amberGlow text-xs font-bold uppercase tracking-widest" data-i18n="calc_badge">Interactive Tool</span>
-<h2 class="font-heading font-black text-3xl sm:text-4xl text-white mt-2" data-i18n="calc_title">TDEE & MACRO CALCULATOR</h2>
-<p class="text-gray-400 text-sm sm:text-base mt-2" data-i18n="calc_subtitle">Input your body stats below to calculate your baseline energy targets.</p></div>
-<div class="glass-card rounded-2xl p-6 sm:p-8 border border-white/10"><div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2" data-i18n="lbl_gender">Gender</label><div class="grid grid-cols-2 gap-3"><button type="button" onclick="setCalcGender('male')" id="calc-gender-male" aria-pressed="true" class="py-3 rounded-xl border border-amberGlow bg-amberGlow/10 text-white font-bold text-sm flex items-center justify-center gap-2"><i class="fas fa-mars"></i> <span data-i18n="opt_male">Male</span></button><button type="button" onclick="setCalcGender('female')" id="calc-gender-female" aria-pressed="false" class="py-3 rounded-xl border border-white/10 bg-surfaceLight text-gray-400 font-bold text-sm flex items-center justify-center gap-2"><i class="fas fa-venus"></i> <span data-i18n="opt_female">Female</span></button></div></div>
-<div><div class="flex justify-between items-center mb-2"><label class="text-xs font-bold text-gray-300 uppercase tracking-wider" data-i18n="lbl_age">Age</label><span id="calc-age-val" class="text-amberGlow font-bold text-sm">25 yrs</span></div><input type="range" id="calc-age" min="18" max="80" value="25" oninput="updateCalculator()" class="w-full accent-amberGlow h-2 bg-surfaceLight rounded-lg cursor-pointer" /></div><div><div class="flex justify-between items-center mb-2"><label class="text-xs font-bold text-gray-300 uppercase tracking-wider" data-i18n="lbl_weight">Current Weight (kg)</label><span id="calc-weight-val" class="text-amberGlow font-bold text-sm">75 kg</span></div><input type="range" id="calc-weight" min="40" max="200" value="75" oninput="updateCalculator()" class="w-full accent-amberGlow h-2 bg-surfaceLight rounded-lg cursor-pointer" /></div><div><div class="flex justify-between items-center mb-2"><label class="text-xs font-bold text-gray-300 uppercase tracking-wider" data-i18n="lbl_height">Current Height (cm)</label><span id="calc-height-val" class="text-amberGlow font-bold text-sm">178 cm</span></div><input type="range" id="calc-height" min="140" max="220" value="178" oninput="updateCalculator()" class="w-full accent-amberGlow h-2 bg-surfaceLight rounded-lg cursor-pointer" /></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2" data-i18n="lbl_goal">Physique Goal</label><select id="calc-goal" onchange="updateCalculator()" class="w-full px-4 py-3 rounded-xl bg-surfaceLight border border-white/10 text-white font-medium focus:outline-none focus:border-amberGlow text-sm"><option value="shred" data-i18n="goal_shred">Shred (Fat Loss Focus)</option><option value="bulk" data-i18n="goal_bulk">Bulk (Hypertrophy & Mass Build)</option><option value="recomp" selected data-i18n="goal_recomp">Recomp (Simultaneous Muscle & Fat Loss)</option></select></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-2" data-i18n="lbl_act">Daily Activity Level</label><select id="calc-activity" onchange="updateCalculator()" class="w-full px-4 py-3 rounded-xl bg-surfaceLight border border-white/10 text-white font-medium focus:outline-none focus:border-amberGlow text-sm"><option value="1.2" data-i18n="act_sed">Sedentary (Desk Job, minimal movement)</option><option value="1.375" data-i18n="act_light">Lightly Active (1-3 gym workouts/week)</option><option value="1.55" selected data-i18n="act_mod">Moderately Active (3-5 intense HIT sessions)</option><option value="1.725" data-i18n="act_very">Very Active (6+ intense workouts/week)</option></select></div>
-</div>
-<div class="mt-8 pt-8 border-t border-white/10"><div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center"><div class="bg-surface p-4 rounded-xl border border-white/5"><span class="block text-[10px] text-gray-400 font-bold uppercase" data-i18n="out_tdee">Estimated TDEE</span><span id="res-tdee" class="font-heading font-black text-2xl text-white mt-1 block">2,450</span><span class="text-[10px] text-gray-500"data-i18n="kcal_day">kcal/day</span></div><div class="bg-amberGlow/10 p-4 rounded-xl border border-amberGlow/30 shadow-amber-glow"><span class="block text-[10px] text-amberGlow font-bold uppercase" data-i18n="out_target">Target Intake</span><span id="res-target" class="font-heading font-black text-2xl text-amberGlow mt-1 block">2,200</span><span class="text-[10px] text-amberGlow/70"data-i18n="kcal_day">kcal/day</span></div><div class="bg-surface p-4 rounded-xl border border-white/5"><span class="block text-[10px] text-gray-400 font-bold uppercase" data-i18n="out_protein">Daily Protein</span><span id="res-protein" class="font-heading font-black text-2xl text-white mt-1 block">165g</span><span class="text-[10px] text-gray-500">~2.2g/kg</span></div><div class="bg-surface p-4 rounded-xl border border-white/5"><span class="block text-[10px] text-gray-400 font-bold uppercase" data-i18n="out_split">Carb / Fat Split</span><span id="res-split" class="font-heading font-black text-lg text-white mt-1 block">220g / 65g</span><span class="text-[10px] text-gray-500" data-i18n="out_c_f">Carbs / Fats</span></div></div>
-<div class="mt-6"><button onclick="sendMacroReportWhatsApp()" class="w-full py-4 rounded-xl bg-amberGlow text-obsidian font-heading font-black text-sm tracking-wide hover:bg-amberHover transition-colors flex items-center justify-center gap-2 shadow-amber-glow"><i class="fab fa-whatsapp text-lg"></i> <span data-i18n="btn_send_stats">SEND MY STATS VIA WHATSAPP</span></button></div></div></div></div></section>
-<section id="payment" class="py-20 bg-obsidian"><div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-16"><span class="text-amberGlow text-xs font-bold uppercase tracking-widest" data-i18n="pay_badge">Payment Options</span>
-<h2 class="font-heading font-black text-3xl sm:text-4xl text-white mt-2" data-i18n="pay_title">SECURE PAYMENT METHODS</h2>
-<p class="text-gray-400 text-sm sm:text-base mt-2" data-i18n="pay_subtitle">Clear fixed rates. Choose a bank transfer or request a Shopier checkout link.</p></div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-<div class="glass-card rounded-2xl p-6 border border-white/10 flex flex-col justify-between"><div>
-<div class="flex items-center justify-between mb-4"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-red-600/20 border border-red-500/40 flex items-center justify-center text-red-500 font-bold"><i class="fas fa-university"></i></div><div><h3 class="font-heading font-bold text-lg text-white">Ziraat Bankası</h3><span class="text-xs text-gray-400" data-i18n="ziraat_sub">Direct Bank Transfer (TRY / USD)</span></div></div><span class="px-2.5 py-1 rounded bg-white/5 text-[10px] font-bold text-gray-300">Local & IBAN</span></div>
-<p class="text-xs text-gray-400 leading-relaxed mb-6" data-i18n="ziraat_desc">Direct bank transfer via Ziraat Bank. Supports TRY EFT/FAST. Contact Coach Mounib for international transfer instructions and fees.</p>
-<div class="space-y-3 bg-surface p-4 rounded-xl border border-white/5 text-xs">
-<div class="flex justify-between items-center"><span class="text-gray-400" data-i18n="bank_holder">Account Holder:</span><span class="text-white font-semibold">Mounib Daghfous</span></div>
-<div class="flex justify-between items-center"><span class="text-gray-400" data-i18n="bank_name">Bank Name:</span><span class="text-white font-semibold">Ziraat Bankası (Türkiye)</span></div>
-<div class="flex justify-between items-center"><span class="text-gray-400" data-i18n="bank_curr">Supported Currencies:</span><span class="text-amberGlow font-bold">TRY (₺) / USD ($)</span></div></div></div>
-<button onclick="openBankDetails()" class="mt-6 w-full py-3 rounded-xl bg-surfaceLight text-white font-heading font-bold text-xs tracking-wide hover:bg-white/20 transition-colors flex items-center justify-center gap-2"><i class="fas fa-copy"></i> <span data-i18n="btn_iban">VIEW IBAN & BANK DETAILS</span></button></div>
-<div class="glass-card rounded-2xl p-6 border border-white/10 flex flex-col justify-between"><div>
-<div class="flex items-center justify-between mb-4"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-blue-600/20 border border-blue-500/40 flex items-center justify-center text-blue-400 font-bold"><i class="fas fa-credit-card"></i></div><div><h3 class="font-heading font-bold text-lg text-white" data-i18n="shopier_title">Shopier Card Payment</h3><span class="text-xs text-gray-400" data-i18n="shopier_sub">Request a Shopier checkout link (card availability varies)</span></div></div><span class="px-2.5 py-1 rounded bg-blue-500/20 text-blue-400 text-[10px] font-bold" data-i18n="instant_tag">Instant</span></div>
-<p class="text-xs text-gray-400 leading-relaxed mb-6" data-i18n="shopier_desc">Ask Coach Mounib for the correct Shopier checkout link. Supported cards, currencies and fees depend on Shopier and your country.</p>
-<div class="space-y-2 bg-surface p-4 rounded-xl border border-white/5 text-xs text-gray-300">
-<div class="flex items-center gap-2"><i class="fas fa-shield-alt text-amberGlow"></i><span data-i18n="sh_f1">Shopier card verification, where supported</span></div>
-<div class="flex items-center gap-2"><i class="fas fa-globe text-amberGlow"></i><span data-i18n="sh_f2">Card availability depends on your country and card issuer</span></div>
-<div class="flex items-center gap-2"><i class="fas fa-bolt text-amberGlow"></i><span data-i18n="sh_f3">Request your checkout link via WhatsApp</span></div></div></div>
-<a id="shopier-link" href="https://wa.me/905016632500" target="_blank" rel="noopener noreferrer" class="mt-6 w-full py-3 rounded-xl bg-amberGlow text-obsidian font-heading font-bold text-xs tracking-wide hover:bg-amberHover transition-colors flex items-center justify-center gap-2 shadow-amber-glow"><span data-i18n="btn_shopier">REQUEST SHOPIER PAYMENT LINK</span> <i class="fas fa-external-link-alt"></i></a></div>
-</div></div></section>
-<section id="faq" class="py-20 bg-surface/30"><div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-16"><span class="text-amberGlow text-xs font-bold uppercase tracking-widest" data-i18n="faq_badge">Clear Answers</span><h2 class="font-heading font-black text-3xl sm:text-4xl text-white mt-2" data-i18n="faq_title">FREQUENTLY ASKED QUESTIONS</h2></div>
-<div class="space-y-4"><div class="glass-card rounded-xl p-5 border border-white/5"><button type="button" onclick="toggleFaq(1)" aria-expanded="false" aria-controls="faq-ans-1" class="w-full flex justify-between items-center text-left"><span class="font-heading font-bold text-base text-white" data-i18n="q1">How does 1-on-1 WhatsApp coaching work?</span><i id="faq-icon-1" class="fas fa-chevron-down text-amberGlow transition-transform"></i></button>
-<div id="faq-ans-1" class="hidden mt-4 text-sm text-gray-400 leading-relaxed border-t border-white/5 pt-3" data-i18n="a1">Once enrolled, you gain direct access to Coach Mounib on WhatsApp. You'll receive your custom workout spreadsheet and dynamic meal structure. Every week, you submit your check-in report with photos, bodyweight trends, and lifting execution videos for review.</div></div>
-<div class="glass-card rounded-xl p-5 border border-white/5"><button type="button" onclick="toggleFaq(2)" aria-expanded="false" aria-controls="faq-ans-2" class="w-full flex justify-between items-center text-left"><span class="font-heading font-bold text-base text-white" data-i18n="q2">What is Mechanical Training to Failure (HIT)?</span><i id="faq-icon-2" class="fas fa-chevron-down text-amberGlow transition-transform"></i></button>
-<div id="faq-ans-2" class="hidden mt-4 text-sm text-gray-400 leading-relaxed border-t border-white/5 pt-3" data-i18n="a2">High-Intensity Training (HIT) generally uses fewer challenging sets, performed with controlled technique and taken close to or, when appropriate, to momentary muscular failure. Not every set needs to reach failure; training effort and volume should match the individual’s experience and recovery.</div></div>
-<div class="glass-card rounded-xl p-5 border border-white/5"><button type="button" onclick="toggleFaq(3)" aria-expanded="false" aria-controls="faq-ans-3" class="w-full flex justify-between items-center text-left"><span class="font-heading font-bold text-base text-white" data-i18n="q3">Can I join if I live outside Turkey?</span><i id="faq-icon-3" class="fas fa-chevron-down text-amberGlow transition-transform"></i></button>
-<div id="faq-ans-3" class="hidden mt-4 text-sm text-gray-400 leading-relaxed border-t border-white/5 pt-3" data-i18n="a3">Yes! Pricing is the same worldwide ($75 USD/month or $200 upfront for 12-week programs), with special rates for Tunisia (see the next question). Shopier payment may be available depending on your country; bank transfer is also an option.</div></div>
-<div class="glass-card rounded-xl p-5 border border-amberGlow/30"><button type="button" onclick="toggleFaq(4)" aria-expanded="false" aria-controls="faq-ans-4" class="w-full flex justify-between items-center text-left gap-3"><span class="font-heading font-bold text-base text-white" data-i18n="q4">Do Tunisian clients get special prices?</span><i id="faq-icon-4" class="fas fa-chevron-down text-amberGlow transition-transform"></i></button>
-<div id="faq-ans-4" class="hidden mt-4 text-sm text-gray-400 leading-relaxed border-t border-white/5 pt-3" data-i18n="a4">Yes! Clients in Tunisia get special local prices with 25% off the first payment: 96.75 DT for the first month of the Monthly VIP Subscription (then 129 DT/month), or 261.75 DT for any 12-week program (then the regular 349 DT price for a future purchase). Message Coach Mounib on WhatsApp to confirm payment details.</div></div></div></div></section>
-<footer class="py-12 bg-obsidian border-t border-white/10 text-center"><div class="max-w-7xl mx-auto px-4"><div class="font-heading font-black text-2xl text-white tracking-wider mb-2">MOUNIB<span class="text-amberGlow">.</span></div>
-<p class="text-xs text-gray-500">© 2026 Mounib Coaching. All rights reserved. Istanbul, Turkey.</p></div></footer>
-<div id="app-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="application-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300">
-<div class="glass-card-amber w-full max-w-xl rounded-2xl p-6 sm:p-8 max-h-[90vh] overflow-y-auto custom-scrollbar relative border border-amberGlow/50 shadow-amber-glow-lg">
-<button type="button" onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white p-2"><i class="fas fa-times text-xl"></i></button>
-<div class="text-center mb-6"><div class="w-12 h-12 rounded-xl bg-amberGlow/20 border border-amberGlow/50 flex items-center justify-center mx-auto mb-3"><i class="fas fa-clipboard-list text-amberGlow text-xl"></i></div>
-<h3 id="application-modal-title" class="font-heading font-black text-2xl text-white" data-i18n="modal_title">1-on-1 Coaching Application</h3><p class="text-xs text-gray-400 mt-1" data-i18n="modal_sub">Direct Route to Coach Mounib Daghfous</p></div>
-<form id="coaching-form" onsubmit="submitCoachingApplication(event)" class="space-y-4">
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="modal_lbl_name">Full Name *</label><input type="text" id="app-name" name="name" autocomplete="name" minlength="2" maxlength="80" required placeholder="e.g. John Doe" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-amberGlow text-sm" /></div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4"><div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="lbl_gender">Gender *</label><div class="grid grid-cols-2 gap-2"><label class="cursor-pointer"><input type="radio" name="app-gender" value="Male" required class="peer sr-only" /><div class="py-3 text-center rounded-xl border border-white/10 bg-surface text-gray-400 text-xs font-bold peer-checked:border-amberGlow peer-checked:bg-amberGlow/10 peer-checked:text-white transition-all flex items-center justify-center gap-1.5"><i class="fas fa-mars text-amberGlow"></i> <span data-i18n="opt_male">Male</span></div></label><label class="cursor-pointer"><input type="radio" name="app-gender" value="Female"  class="peer sr-only" /><div class="py-3 text-center rounded-xl border border-white/10 bg-surface text-gray-400 text-xs font-bold peer-checked:border-pink-500 peer-checked:bg-pink-500/10 peer-checked:text-white transition-all flex items-center justify-center gap-1.5"><i class="fas fa-venus text-pink-400"></i> <span data-i18n="opt_female">Female</span></div></label></div></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="lbl_age">Age *</label><input type="number" id="app-age" name="age" required placeholder="25" min="18" max="80" step="1" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-amberGlow text-sm" /></div></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="modal_lbl_phone">Phone / WhatsApp Number *</label><input type="tel" id="app-phone" name="phone" autocomplete="tel" minlength="7" maxlength="25" pattern="[+0-9() .\-]{7,25}" required placeholder="e.g. +1 555 123 4567" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-amberGlow text-sm" /></div>
-<div class="grid grid-cols-2 gap-4"><div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="lbl_weight">Current Weight (kg) *</label><input type="number" id="app-weight" name="weight" required placeholder="75" min="30" max="300" step="0.1" inputmode="decimal" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-amberGlow text-sm" /></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="lbl_height">Current Height (cm) *</label><input type="number" id="app-height" name="height" required placeholder="178" min="100" max="250" step="1" inputmode="numeric" class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-amberGlow text-sm" /></div></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="modal_lbl_prog">Selected Program *</label><select id="app-program" name="program" required class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white focus:outline-none focus:border-amberGlow text-sm"><option value="The Shred Protocol (12-Week)">The Shred Protocol (12-Week - first payment: $150 / ₺7,500 / 261.75 DT; then regular price)</option><option value="Lean Bulk Blueprint (12-Week)">Lean Bulk Blueprint (12-Week - first payment: $150 / ₺7,500 / 261.75 DT; then regular price)</option><option value="Recomp & Maintain (12-Week)">Recomp & Maintain (12-Week - first payment: $150 / ₺7,500 / 261.75 DT; then regular price)</option><option value="Monthly VIP Subscription">Monthly VIP Subscription (first month: $56.25 / ₺2,812.50 / 96.75 DT; then regular price)</option></select></div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4"><div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="lbl_goal">Primary Goal *</label><select id="app-goal" name="goal" required class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white focus:outline-none focus:border-amberGlow text-sm"><option value="Fat Loss Focus">Fat Loss Focus</option><option value="Lean Muscle Hypertrophy">Lean Muscle Hypertrophy</option><option value="Body Recomposition">Body Recomposition</option></select></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="modal_lbl_exp">Experience Level *</label><select id="app-exp" name="experience" required class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white focus:outline-none focus:border-amberGlow text-sm"><option value="Beginner (< 1 Year)" data-i18n="exp_beg">Beginner (&lt; 1 Year)</option><option value="Intermediate (1-3 Years)" data-i18n="exp_int">Intermediate (1-3 Years)</option><option value="Advanced (3+ Years)" data-i18n="exp_adv">Advanced (3+ Years)</option></select></div></div>
-<div><label class="block text-xs font-bold text-gray-300 uppercase tracking-wider mb-1" data-i18n="modal_lbl_notes">Training History & Notes</label><textarea id="app-notes" name="notes" maxlength="1500" rows="2" placeholder="Tell Coach Mounib about your training experience, injuries, or dietary preferences..." class="w-full px-4 py-3 rounded-xl bg-surface border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-amberGlow text-sm"></textarea></div>
-<button type="submit" id="app-submit-btn" class="w-full py-4 rounded-xl bg-amberGlow text-obsidian font-heading font-black text-sm tracking-wide hover:bg-amberHover transition-colors flex items-center justify-center gap-2 shadow-amber-glow mt-4"><i class="fab fa-whatsapp text-lg"></i> <span data-i18n="btn_submit_wa">SUBMIT APPLICATION VIA WHATSAPP</span></button>
-</form></div></div>
-<div id="bank-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="bank-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300">
-<div class="glass-card rounded-2xl p-6 sm:p-8 max-w-md w-full relative border border-white/10">
-<button type="button" onclick="closeBankModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white p-2"><i class="fas fa-times text-xl"></i></button>
-<h3 id="bank-modal-title" class="font-heading font-bold text-xl text-white mb-4">Ziraat Bank Transfer</h3>
-<div class="space-y-4 text-xs"><div class="p-3 bg-surface rounded-xl border border-white/5"><span class="text-gray-400 block mb-1">Account Holder Name</span><span class="text-white font-bold text-sm">MOUNIB DAGHFOUS</span></div>
-<div class="p-3 bg-surface rounded-xl border border-white/5"><span class="text-gray-400 block mb-1">Ziraat IBAN (TRY / USD)</span><div class="flex items-center justify-between gap-2"><span id="iban-text" class="text-amberGlow font-mono font-bold text-xs">TR16 0001 0090 1077 4707 2050 01</span><button onclick="copyToClipboard('TR16 0001 0090 1077 4707 2050 01', 'IBAN Copied!')" class="p-2 text-gray-300 hover:text-white"><i class="fas fa-copy"></i></button></div></div></div>
-<button type="button" onclick="closeBankModal()" class="mt-6 w-full py-3 rounded-xl bg-surfaceLight text-white font-bold text-xs">CLOSE WINDOW</button></div></div>
+<div class="rs"><div><b id="r1"></b><small data-i="rt"></small></div><div><b id="r2"></b><small data-i="rg"></small></div><div><b id="r3"></b><small data-i="rp"></small></div><div><b id="r4"></b><small data-i="rc"></small></div></div>
+<button class="btn" style="width:100%" onclick="sendStats()" data-i="send"></button></div></div></section>
+
+<section id="faq" style="padding-top:8px"><div class="w" style="max-width:800px"><h2 class="r" data-i="fh"></h2>
+<details class="r"><summary><span data-i="q1"></span></summary><p data-i="a1"></p></details>
+<details class="r"><summary><span data-i="q2"></span></summary><p data-i="a2"></p></details>
+<details class="r"><summary><span data-i="q3"></span></summary><p data-i="a3"></p></details>
+<details class="r"><summary><span data-i="q4"></span></summary><p data-i="a4"></p></details></div></section>
+
+<section style="padding-top:8px"><div class="w" style="max-width:800px"><div class="box r"><h2 style="font-size:2rem" data-i="payh"></h2><p style="color:var(--mut);margin-bottom:18px" data-i="pays"></p>
+<div class="pay"><details style="margin:0;min-width:220px"><summary><span data-i="bank"></span></summary><div style="padding-bottom:18px"><small>MOUNIB DAGHFOUS · Ziraat Bankası</small><div class="ib" id="ibn">TR16 0001 0090 1077 4707 2050 01</div><button class="btn o" onclick="cp()" id="cpb" data-i="copy"></button></div></details>
+<a class="btn" href="https://www.shopier.com" target="_blank" rel="noopener noreferrer" data-i="shop"></a></div></div></div></section>
+</main>
+
+<footer><div class="w"><div class="logo">MOUNIB<b>.</b></div><p data-i="disc"></p><p data-i="priv"></p><p id="yr"></p></div></footer>
+<div class="sb"><button class="btn" onclick="openApply(0)" data-i="apply"></button><a class="btn o" target="_blank" rel="noopener noreferrer" href="https://wa.me/905016632500">WhatsApp</a></div>
+<div id="ck" hidden><span data-i="ck"></span><button onclick="ckSet('granted')" data-i="ok"></button><button onclick="ckSet('denied')" data-i="no"></button></div>
+
+<dialog id="dlg"><form id="af"><h2 data-i="fh2"></h2>
+<label><span data-i="fn"></span><input id="f_name" required minlength="2" maxlength="80" autocomplete="name"></label>
+<label><span data-i="fphone"></span><input id="f_phone" type="tel" required minlength="7" maxlength="25" pattern="[+0-9() .\-]{7,25}" autocomplete="tel"></label>
+<div class="two"><label><span data-i="la"></span><input id="f_age" type="number" required min="18" max="80"></label><label><span data-i="lw"></span><input id="f_w" type="number" required min="30" max="300" step="0.1"></label><label><span data-i="lh"></span><input id="f_h" type="number" required min="100" max="250"></label></div>
+<label><span data-i="fprog"></span><select id="f_prog"></select></label>
+<label><span data-i="fnotes"></span><textarea id="f_notes" rows="2" maxlength="1500"></textarea></label>
+<label class="ok"><input type="checkbox" id="f_ok" required><span data-i="cons"></span></label>
+<button class="btn" type="submit" data-i="send2"></button><button class="btn o" type="button" onclick="dlg.close()" data-i="close"></button></form></dialog>
+
 <script>
-const COACH_PHONE = '905016632500';
-let currentGender = 'male';
-let currentLanguage = 'en';
-let currentReportText = '';
-const translations = {
-"en": {
-"tagline": "Physique Coaching",
-"discount_ribbon": "25% off your first payment on every coaching offer",
-"discount_badge": "25% OFF FIRST PAYMENT",
-"discount_first_only": "25% discount applies to your first payment only.",
-"nav_programs": "Programs",
-"nav_calculator": "Macro Calculator",
-"nav_payment": "Payment Options",
-"nav_faq": "FAQ",
-"btn_apply_now": "APPLY NOW 🔥",
-"hero_badge": "High-Intensity Training & Recomposition",
-"hero_title_1": "Transform Your Physique",
-"hero_title_2": "Without Junk Volume.",
-"hero_subtitle": "Personalized 1-on-1 coaching with Coach Mounib Daghfous, combining structured training, tailored nutrition guidance, and direct WhatsApp support.",
-"btn_hero_apply": "START 1-ON-1 COACHING",
-"btn_hero_calc": "Calculate Macros",
-"stat_failure": "Training to Failure",
-"stat_access": "Direct Access",
-"stat_custom": "Custom Protocols",
-"stat_pricing": "Clients Worldwide",
-"prog_sec_title_1": "SCIENCE-BASED",
-"prog_sec_title_2": "OFFERS",
-"prog_sec_subtitle": "Select your protocol. Every package includes direct WhatsApp interaction, video exercise form audits, and custom progressive overload tracking.",
-"badge_flexible": "Most Flexible",
-"card1_title": "Monthly VIP Subscription",
-"card1_subtitle": "Flexible Month-to-Month",
-"per_month": "USD / month",
-"per_month_short": "month",
-"c1_f1": "Custom weekly workout & nutrition plan updates",
-"c1_f2": "24/7 direct WhatsApp access with Coach Mounib",
-"c1_f3": "Video execution & exercise form checks",
-"c1_f4": "Weekly check-in protocol & accountability",
-"c1_f5": "Ongoing macro & cardio adjustments",
-"btn_select": "SELECT PROGRAM",
-"badge_12week": "12-Week Transformation",
-"card2_tag": "Fat Loss Focus",
-"card2_title": "The Shred Protocol",
-"upfront_12w": "12 Weeks Upfront",
-"upfront_text": "USD Upfront",
-"save_tag": "Save $25 / ₺1,250",
-"c2_f1": "Comprehensive 12-Week fat loss roadmap",
-"c2_f2": "Dynamic deficit macro structuring & refeeds",
-"c2_f3": "Specialized High-Intensity (HIT) training",
-"c2_f4": "Weekly photo, weight & biometric check-ins",
-"c2_f5": "Evidence-informed supplement guidance and nutrition adjustments",
-"card3_tag": "12-Week Mass Build",
-"card3_title": "Lean Bulk Blueprint",
-"c3_f1": "Hypertrophy protocol targeting mechanical failure",
-"c3_f2": "A tailored calorie surplus to support muscle growth while limiting unnecessary fat gain",
-"c3_f3": "Progressive overload strength tracking",
-"c3_f4": "Weekly execution reviews & form analysis",
-"c3_f5": "Lagging body part specialization techniques",
-"card4_tag": "12-Week Recomp",
-"card4_title": "Recomp & Maintain",
-"c4_f1": "Simultaneous fat loss & muscle growth protocol",
-"c4_f2": "Maintenance-calorie planning and flexible macro adjustments",
-"c4_f3": "Hybrid calisthenics & heavy resistance plan",
-"c4_f4": "Sustainable lifestyle habit integration",
-"c4_f5": "Weekly check-ins & progress adjustments",
-"calc_badge": "Interactive Tool",
-"calc_title": "TDEE & MACRO CALCULATOR",
-"calc_subtitle": "Input your body stats below to calculate your baseline energy targets.",
-"lbl_gender": "Gender",
-"opt_male": "Male",
-"opt_female": "Female",
-"lbl_age": "Age",
-"lbl_weight": "Current Weight (kg)",
-"lbl_height": "Current Height (cm)",
-"lbl_goal": "Physique Goal",
-"goal_shred": "Shred (Fat Loss)",
-"goal_bulk": "Bulk (Hypertrophy & Mass Build)",
-"goal_recomp": "Recomp (Simultaneous Muscle & Fat Loss)",
-"lbl_act": "Daily Activity Level",
-"act_sed": "Sedentary (Desk Job, minimal movement)",
-"act_light": "Lightly Active (1-3 gym workouts/week)",
-"act_mod": "Moderately Active (3-5 intense HIT sessions)",
-"act_very": "Very Active (6+ intense workouts/week)",
-"out_tdee": "Estimated TDEE",
-"out_target": "Target Intake",
-"out_protein": "Daily Protein",
-"out_split": "Carb / Fat Split",
-"out_c_f": "Carbs / Fats",
-"btn_send_stats": "SEND MY STATS VIA WHATSAPP",
-"pay_badge": "Payment Options",
-"pay_title": "SECURE PAYMENT METHODS",
-"pay_subtitle": "Clear fixed rates. Choose a bank transfer or request a Shopier checkout link.",
-"ziraat_sub": "Direct Bank Transfer (TRY / USD)",
-"ziraat_desc": "Direct bank transfer via Ziraat Bank. Supports TRY EFT/FAST. Contact Coach Mounib for international transfer instructions and fees.",
-"bank_holder": "Account Holder:",
-"bank_name": "Bank Name:",
-"bank_curr": "Supported Currencies:",
-"btn_iban": "VIEW IBAN & BANK DETAILS",
-"shopier_sub": "Request a Shopier checkout link (card availability varies)",
-"instant_tag": "Instant",
-"shopier_desc": "Ask Coach Mounib for the correct Shopier checkout link. Supported cards, currencies and fees depend on Shopier and your country.",
-"sh_f1": "Shopier card verification, where supported",
-"sh_f2": "Card availability depends on your country and card issuer",
-"sh_f3": "Request your checkout link via WhatsApp",
-"btn_shopier": "REQUEST SHOPIER PAYMENT LINK",
-"faq_badge": "Clear Answers",
-"faq_title": "FREQUENTLY ASKED QUESTIONS",
-"q1": "How does 1-on-1 WhatsApp coaching work?",
-"a1": "Once enrolled, you gain direct access to Coach Mounib on WhatsApp. You'll receive your custom workout spreadsheet and dynamic meal structure. Every week, you submit your check-in report with photos, bodyweight trends, and lifting execution videos for review.",
-"q2": "What is Mechanical Training to Failure (HIT)?",
-"a2": "High-Intensity Training (HIT) generally uses fewer challenging sets, performed with controlled technique and taken close to or, when appropriate, to momentary muscular failure. Not every set needs to reach failure; training effort and volume should match the individual’s experience and recovery.",
-"q3": "Can I join if I live outside Turkey?",
-"a3": "Yes! Pricing is the same worldwide ($75 USD/month or $200 upfront for 12-week programs), with special rates for Tunisia (see the next question). Shopier payment may be available depending on your country; bank transfer is also an option.",
-"modal_title": "1-on-1 Coaching Application",
-"modal_sub": "Direct Route to Coach Mounib Daghfous",
-"modal_lbl_name": "Full Name *",
-"modal_lbl_phone": "Phone / WhatsApp Number *",
-"modal_lbl_prog": "Selected Program *",
-"modal_lbl_exp": "Experience Level *",
-"exp_beg": "Beginner (< 1 Year)",
-"exp_int": "Intermediate (1-3 Years)",
-"exp_adv": "Advanced (3+ Years)",
-"modal_lbl_notes": "Training History & Notes",
-"btn_submit_wa": "SUBMIT APPLICATION VIA WHATSAPP",
-"p_choose": "Choose a program",
-"choose_goal": "Choose your primary goal",
-"choose_experience": "Choose your experience level",
-"none": "No additional notes",
-"p_choose": "Choose a program",
-"choose_goal": "Choose your primary goal",
-"choose_experience": "Choose your experience level",
-"none": "No additional notes",
-"tn_label": "Tunisia",
-"q4": "Do Tunisian clients get special prices?",
-"a4": "Yes! Clients in Tunisia get special local prices with 25% off the first payment: 96.75 DT for the first month of the Monthly VIP Subscription (then 129 DT/month), or 261.75 DT for any 12-week program (then the regular 349 DT price for a future purchase). Message Coach Mounib on WhatsApp to confirm payment details.",
-"m_gender": "Gender *",
-"m_age": "Age *",
-"m_weight": "Current Weight (kg) *",
-"m_height": "Current Height (cm) *",
-"m_goal": "Primary Goal *",
-"mg_shred": "Fat Loss",
-"mg_bulk": "Lean Muscle Hypertrophy",
-"mg_recomp": "Body Recomposition",
-"p_shred": "The Shred Protocol (12 Weeks – first payment $150 / ₺7,500 / 261.75 DT)",
-"p_bulk": "Lean Bulk Blueprint (12 Weeks – first payment $150 / ₺7,500 / 261.75 DT)",
-"p_recomp": "Recomp & Maintain (12 Weeks – first payment $150 / ₺7,500 / 261.75 DT)",
-"p_month": "Monthly VIP Subscription (first month: $56.25 / ₺2,812.50 / 96.75 DT; then regular price)",
-"ph_name": "e.g. John Doe",
-"ph_phone": "e.g. +1 555 123 4567",
-"ph_notes": "Tell Coach Mounib about your training experience, injuries, or dietary preferences...",
-"bank_title": "Ziraat Bank Transfer",
-"bank_holder_lbl": "Account Holder Name",
-"iban_lbl": "Ziraat IBAN (TRY / USD)",
-"close_btn": "CLOSE WINDOW",
-"local_iban": "Local & IBAN",
-"wa_fail": "Didn’t open? ",
-"wa_open": "Open WhatsApp",
-"wa_copy": "Copy report",
-"consent": "I confirm that I am 18 or older and agree to open a WhatsApp message addressed to Coach Mounib with the details I entered. I understand that I must press Send in WhatsApp.",
-"f_disc": "Educational coaching only, not medical advice. Consult a doctor before starting any training or nutrition program. Calculator results are estimates. Results vary and are not guaranteed. Services are for adults (18+).",
-"f_priv": "Privacy: this website does not store your application. If you choose to continue, it opens a pre-filled WhatsApp message addressed to Coach Mounib; you review it and decide whether to send it. WhatsApp then handles the message under its own privacy policy. Google Analytics runs only if you accept analytics.",
-"f_contact": "Contact on WhatsApp",
-"ck_msg": "We use Google Analytics to understand site usage. Analytics runs only if you accept.",
-"ck_ok": "Accept",
-"ck_no": "Decline",
-"ck_settings": "Cookie settings",
-"t_open": "Opening WhatsApp...",
-"t_req": "Please complete all required fields.",
-"t_noreport": "There is no report to copy yet.",
-"t_report": "Report copied!",
-"t_iban": "IBAN copied!",
-"t_copied": "Copied to clipboard!",
-"t_copyfail": "Copy failed. Please select and copy the text manually.",
-"title": "Mounib Coaching | High-Intensity Physique Transformation",
-"close_lbl": "Close",
-"copy_iban": "Copy IBAN",
-"menu_lbl": "Toggle navigation menu",
-"home_lbl": "Mounib Coaching home",
-"stat_global": "Global",
-"kcal_day": "kcal/day",
-"shopier_title": "Shopier Card Payment",
-"f_rights": "© {y} Mounib Coaching. All rights reserved. Istanbul, Turkey."
-},
-"fr": {
-"tagline": "Coaching Physique",
-"discount_ribbon": "25 % de réduction sur votre premier paiement pour chaque offre",
-"discount_badge": "-25 % SUR LE PREMIER PAIEMENT",
-"discount_first_only": "La réduction de 25 % s’applique uniquement à votre premier paiement.",
-"nav_programs": "Programmes",
-"nav_calculator": "Calculateur de Macros",
-"nav_payment": "Moyens de Paiement",
-"nav_faq": "FAQ",
-"btn_apply_now": "POSTULER 🔥",
-"hero_badge": "Entraînement Haute Intensité et Recomposition",
-"hero_title_1": "Transformez Votre Physique",
-"hero_title_2": "Sans Volume Inutile.",
-"hero_subtitle": "Coaching personnalisé en tête-à-tête avec Coach Mounib Daghfous : entraînement structuré, conseils nutritionnels adaptés et suivi direct sur WhatsApp.",
-"btn_hero_apply": "COMMENCER LE COACHING 1-À-1",
-"btn_hero_calc": "Calculer les Macros",
-"stat_failure": "Entraînement jusqu’à l’échec musculaire",
-"stat_access": "Accès Direct",
-"stat_custom": "Protocoles Sur Mesure",
-"stat_pricing": "Clients dans le Monde",
-"prog_sec_title_1": "PROGRAMMES BASÉS SUR",
-"prog_sec_title_2": "LA SCIENCE",
-"prog_sec_subtitle": "Choisissez votre protocole. Chaque offre inclut un accès direct WhatsApp, des analyses vidéo de votre technique et un suivi de la surcharge progressive.",
-"badge_flexible": "Le Plus Flexible",
-"card1_title": "Abonnement VIP Mensuel",
-"card1_subtitle": "Mois par Mois, Sans Engagement",
-"per_month": "USD / mois",
-"per_month_short": "mois",
-"c1_f1": "Mises à jour hebdomadaires du plan d'entraînement et de nutrition",
-"c1_f2": "Accès direct 24h/24 sur WhatsApp avec Coach Mounib",
-"c1_f3": "Vérification vidéo de l'exécution et de la technique",
-"c1_f4": "Bilan hebdomadaire et suivi de responsabilisation",
-"c1_f5": "Ajustements continus des macros et du cardio",
-"btn_select": "CHOISIR CE PROGRAMME",
-"badge_12week": "Transformation en 12 Semaines",
-"card2_tag": "Perte de graisse",
-"card2_title": "Le Protocole Shred",
-"upfront_12w": "12 Semaines d'Avance",
-"upfront_text": "USD d'Avance",
-"save_tag": "Économisez $25 / ₺1,250",
-"c2_f1": "Feuille de route complète de 12 semaines pour perdre du gras",
-"c2_f2": "Déficit calorique dynamique et refeeds",
-"c2_f3": "Entraînement Haute Intensité (HIT) spécialisé",
-"c2_f4": "Bilans hebdomadaires : photos, poids et mesures",
-"c2_f5": "Conseils sur les compléments fondés sur les données disponibles et ajustements nutritionnels",
-"card3_tag": "Prise de Masse 12 Semaines",
-"card3_title": "Plan Lean Bulk",
-"c3_f1": "Protocole d'hypertrophie visant l'échec musculaire",
-"c3_f2": "Surplus calorique adapté pour favoriser la prise de muscle tout en limitant la prise de graisse",
-"c3_f3": "Suivi de la force et de la surcharge progressive",
-"c3_f4": "Revues hebdomadaires d'exécution et analyse de la technique",
-"c3_f5": "Techniques de spécialisation pour les points faibles",
-"card4_tag": "Recomp 12 Semaines",
-"card4_title": "Recomp & Maintien",
-"c4_f1": "Protocole de perte de gras et prise de muscle simultanées",
-"c4_f2": "Planification des calories de maintien et ajustements flexibles des macros",
-"c4_f3": "Plan hybride calisthénie et charges lourdes",
-"c4_f4": "Intégration d'habitudes de vie durables",
-"c4_f5": "Bilans hebdomadaires et ajustements de progression",
-"calc_badge": "Outil Interactif",
-"calc_title": "CALCULATEUR DE TDEE ET DE MACROS",
-"calc_subtitle": "Saisissez vos données pour calculer vos besoins énergétiques de base.",
-"lbl_gender": "Sexe",
-"opt_male": "Homme",
-"opt_female": "Femme",
-"lbl_age": "Âge",
-"lbl_weight": "Poids Actuel (kg)",
-"lbl_height": "Taille Actuelle (cm)",
-"lbl_goal": "Objectif Physique",
-"goal_shred": "Sèche (Perte de graisse)",
-"goal_bulk": "Prise de Masse (Hypertrophie)",
-"goal_recomp": "Recomp (Perdre du Gras en Gagnant du Muscle)",
-"lbl_act": "Niveau d'Activité Quotidien",
-"act_sed": "Sédentaire (Travail de bureau, peu de mouvement)",
-"act_light": "Légèrement Actif (1-3 séances par semaine)",
-"act_mod": "Modérément Actif (3-5 séances HIT intenses)",
-"act_very": "Très Actif (6+ séances intenses par semaine)",
-"out_tdee": "TDEE Estimé",
-"out_target": "Apport Cible",
-"out_protein": "Protéines Quotidiennes",
-"out_split": "Répartition Glucides / Lipides",
-"out_c_f": "Glucides / Lipides",
-"btn_send_stats": "ENVOYER MES DONNÉES PAR WHATSAPP",
-"pay_badge": "Moyens de Paiement",
-"pay_title": "PAIEMENT SÉCURISÉ",
-"pay_subtitle": "Tarifs fixes et transparents. Choisissez le virement bancaire ou demandez un lien de paiement Shopier.",
-"ziraat_sub": "Virement Bancaire Direct (TRY / USD)",
-"ziraat_desc": "Virement via Ziraat Bank. Les virements EFT/FAST en TRY sont pris en charge. Contactez Coach Mounib pour les instructions et frais des virements internationaux.",
-"bank_holder": "Titulaire du Compte :",
-"bank_name": "Banque :",
-"bank_curr": "Devises Acceptées :",
-"btn_iban": "VOIR L'IBAN ET LES DÉTAILS BANCAIRES",
-"shopier_sub": "Demander un lien de paiement Shopier",
-"instant_tag": "Instantané",
-"shopier_desc": "Demandez à Coach Mounib le lien de paiement Shopier approprié. Les cartes, devises et frais disponibles dépendent de Shopier et de votre pays.",
-"sh_f1": "Vérification de carte Shopier, si disponible",
-"sh_f2": "Les cartes acceptées dépendent de votre pays et de votre banque",
-"sh_f3": "Demandez votre lien de paiement sur WhatsApp",
-"btn_shopier": "DEMANDER UN LIEN DE PAIEMENT SHOPIER",
-"faq_badge": "Réponses Claires",
-"faq_title": "QUESTIONS FRÉQUENTES",
-"q1": "Comment fonctionne le coaching 1-à-1 sur WhatsApp ?",
-"a1": "Une fois inscrit, vous avez un accès direct à Coach Mounib sur WhatsApp. Vous recevez votre programme d'entraînement et votre plan alimentaire sur mesure. Chaque semaine, vous envoyez votre bilan avec photos, évolution du poids et vidéos de vos séries pour analyse.",
-"q2": "Qu'est-ce que l'entraînement à l'échec musculaire (HIT) ?",
-"a2": "Le High-Intensity Training (HIT) utilise généralement moins de séries difficiles, exécutées avec une technique contrôlée et menées près de l’échec musculaire ou jusqu’à celui-ci lorsque cela est approprié. Toutes les séries ne doivent pas nécessairement aller à l’échec ; l’effort et le volume doivent être adaptés à l’expérience et à la récupération de chacun.",
-"q3": "Puis-je m'inscrire si j'habite hors de Turquie ?",
-"a3": "Oui ! Les tarifs sont identiques dans le monde entier, avec des tarifs spéciaux pour la Tunisie (voir la question suivante). Le paiement via Shopier dépend de votre pays ; le virement bancaire est également possible.",
-"modal_title": "Candidature au Coaching 1-à-1",
-"modal_sub": "Accès Direct à Coach Mounib Daghfous",
-"modal_lbl_name": "Nom Complet *",
-"modal_lbl_phone": "Téléphone / WhatsApp *",
-"modal_lbl_prog": "Programme Choisi *",
-"modal_lbl_exp": "Niveau d'Expérience *",
-"exp_beg": "Débutant (< 1 an)",
-"exp_int": "Intermédiaire (1-3 ans)",
-"exp_adv": "Avancé (3+ ans)",
-"modal_lbl_notes": "Historique d'Entraînement et Notes",
-"btn_submit_wa": "ENVOYER MA CANDIDATURE PAR WHATSAPP",
-"p_choose": "Choisissez un programme",
-"choose_goal": "Choisissez votre objectif principal",
-"choose_experience": "Choisissez votre niveau d’expérience",
-"none": "Aucune remarque supplémentaire",
-"tn_label": "Tunisie",
-"q4": "Les clients tunisiens bénéficient-ils de tarifs spéciaux ?",
-"a4": "Oui ! Les clients en Tunisie bénéficient de 25 % de réduction sur le premier paiement : 96,75 DT pour le premier mois de l’abonnement VIP (puis 129 DT/mois), ou 261,75 DT pour un programme de 12 semaines (le tarif normal de 349 DT s’appliquera à un futur achat). Écrivez à Coach Mounib sur WhatsApp pour confirmer les modalités de paiement.",
-"m_gender": "Sexe *",
-"m_age": "Âge *",
-"m_weight": "Poids Actuel (kg) *",
-"m_height": "Taille Actuelle (cm) *",
-"m_goal": "Objectif Principal *",
-"mg_shred": "Perte de graisse",
-"mg_bulk": "Hypertrophie Musculaire Propre",
-"mg_recomp": "Recomposition Corporelle",
-"p_shred": "Le Protocole Shred (12 Semaines – premier paiement $150 / ₺7,500 / 261.75 DT)",
-"p_bulk": "Plan Lean Bulk (12 Semaines – premier paiement $150 / ₺7,500 / 261.75 DT)",
-"p_recomp": "Recomp & Maintien (12 Semaines – premier paiement $150 / ₺7,500 / 261.75 DT)",
-"p_month": "Abonnement VIP Mensuel (premier mois $56.25 / ₺2,812.50 / 96.75 DT ; puis tarif normal)",
-"ph_name": "ex. Jean Dupont",
-"ph_phone": "ex. +33 6 12 34 56 78",
-"ph_notes": "Parlez à Coach Mounib de votre expérience, de vos blessures ou de vos préférences alimentaires...",
-"bank_title": "Virement Ziraat Bank",
-"bank_holder_lbl": "Titulaire du Compte",
-"iban_lbl": "IBAN Ziraat (TRY / USD)",
-"close_btn": "FERMER LA FENÊTRE",
-"local_iban": "Local et IBAN",
-"wa_fail": "Ça ne s’est pas ouvert ? ",
-"wa_open": "Ouvrir WhatsApp",
-"wa_copy": "Copier le rapport",
-"consent": "Je confirme avoir 18 ans ou plus et j’accepte l’ouverture d’un message WhatsApp adressé à Coach Mounib avec les informations saisies. Je comprends que je dois appuyer sur Envoyer dans WhatsApp.",
-"f_disc": "Coaching à visée éducative uniquement, ne constitue pas un avis médical. Consultez un médecin avant de commencer tout programme d’entraînement ou d’alimentation. Les résultats du calculateur sont des estimations. Les résultats varient et ne sont pas garantis. Services réservés aux adultes (18+).",
-"f_priv": "Confidentialité : ce site ne stocke pas votre candidature. Si vous choisissez de continuer, un message WhatsApp prérempli et adressé à Coach Mounib s’ouvre ; vous pouvez le vérifier et décider de l’envoyer ou non. WhatsApp traite ensuite le message selon sa propre politique de confidentialité. Google Analytics ne fonctionne que si vous acceptez les statistiques.",
-"f_contact": "Contact sur WhatsApp",
-"ck_msg": "Nous utilisons Google Analytics pour comprendre l’utilisation du site. Les statistiques ne sont activées que si vous acceptez.",
-"ck_ok": "Accepter",
-"ck_no": "Refuser",
-"ck_settings": "Paramètres des cookies",
-"t_open": "Ouverture de WhatsApp...",
-"t_req": "Veuillez remplir tous les champs obligatoires.",
-"t_noreport": "Aucun rapport à copier pour le moment.",
-"t_report": "Rapport copié !",
-"t_iban": "IBAN copié !",
-"t_copied": "Copié dans le presse-papiers !",
-"t_copyfail": "Échec de la copie. Sélectionnez et copiez le texte manuellement.",
-"title": "Mounib Coaching | Transformation Physique Haute Intensité",
-"close_lbl": "Fermer",
-"copy_iban": "Copier l’IBAN",
-"menu_lbl": "Ouvrir/fermer le menu",
-"home_lbl": "Accueil Mounib Coaching",
-"stat_global": "Mondial",
-"kcal_day": "kcal/jour",
-"shopier_title": "Paiement par carte Shopier",
-"f_rights": "© {y} Mounib Coaching. Tous droits réservés. Istanbul, Turquie."
-},
-"ar": {
-"tagline": "تدريب شخصي لبناء الجسم",
-"discount_ribbon": "خصم 25٪ على دفعتك الأولى في جميع عروض التدريب",
-"discount_badge": "خصم 25٪ على الدفعة الأولى",
-"discount_first_only": "يُطبَّق الخصم بنسبة 25٪ على دفعتك الأولى فقط.",
-"nav_programs": "البرامج",
-"nav_calculator": "حاسبة الماكروز",
-"nav_payment": "طرق الدفع",
-"nav_faq": "الأسئلة الشائعة",
-"btn_apply_now": "قدّم الآن 🔥",
-"hero_badge": "تدريب عالي الشدة وإعادة تشكيل الجسم",
-"hero_title_1": "غيّر شكل جسمك",
-"hero_title_2": "بدون تكرارات بلا فائدة.",
-"hero_subtitle": "تدريب شخصي فردي مع الكوتش منيب دغفوس، يجمع بين برنامج تدريبي منظم، وتوجيه غذائي مناسب، ومتابعة مباشرة عبر واتساب.",
-"btn_hero_apply": "ابدأ التدريب المباشر",
-"btn_hero_calc": "احسب السعرات والماكروز",
-"stat_failure": "التدريب حتى الفشل العضلي",
-"stat_access": "تواصل مباشر 24/7",
-"stat_custom": "برامج مخصصة",
-"stat_pricing": "عملاء من كل العالم",
-"prog_sec_title_1": "باقات مبنية على",
-"prog_sec_title_2": "أسس علمية",
-"prog_sec_subtitle": "اختر برنامجك. جميع الباقات تتضمن تواصل مباشر عبر الواتساب، تحليل فيديوهات التمرين، ومتابعة أوزانك.",
-"badge_flexible": "الأكثر مرونة",
-"card1_title": "اشتراك VIP الشهري",
-"card1_subtitle": "تجديد شهري مرن",
-"per_month": "دولار / شهرياً",
-"per_month_short": "شهرياً",
-"c1_f1": "تحديثات أسبوعية للتغذية والجدول التدريبي",
-"c1_f2": "تواصل مباشر 24/7 على الواتساب مع الكوتش منيب",
-"c1_f3": "فحص وتصحيح التكنيك بفيديوهات التمرين",
-"c1_f4": "بروتوكول متابعة وتقييم أسبوعي",
-"c1_f5": "تعديل مستمر للماكروز والكارديو",
-"btn_select": "اختر البرنامج",
-"badge_12week": "تحول في 12 أسبوع",
-"card2_tag": "التركيز على خفض الدهون",
-"card2_title": "بروتوكول التنشيف (Shred)",
-"upfront_12w": "12 أسبوع دفعة واحدة",
-"upfront_text": "دولار دفعة واحدة",
-"save_tag": "وفر 25$ / 1,250 ليرة",
-"c2_f1": "خطة متكاملة لـ 12 أسبوع لحرق الدهون",
-"c2_f2": "تعديل ديناميكي للعجز الحراري ووجبات اعادة التعبئة",
-"c2_f3": "تمارين الجهد العالي (HIT) المخصصة",
-"c2_f4": "متابعة أسبوعية بالصور والوزن والقياسات",
-"c2_f5": "إرشادات مبنية على الأدلة بشأن المكملات وتعديلات التغذية",
-"card3_tag": "بناء عضلات 12 أسبوع",
-"card3_title": "مخطط الضخامة (Clean Bulk)",
-"c3_f1": "بروتوكول تضخيم يعتمد على الفشل العضلي",
-"c3_f2": "فائض سعرات مناسب لدعم بناء العضلات مع الحد من زيادة الدهون غير الضرورية",
-"c3_f3": "متابعة زيادة الأحمال التدريجية",
-"c3_f4": "مراجعة أسبوعية لأداء التمرين والتكنيك",
-"c3_f5": "تقنيات استهداف العضلات الضعيفة",
-"card4_tag": "إعادة تشكيل الجسم 12 أسبوع",
-"card4_title": "المحافظة وإعادة التشكيل",
-"c4_f1": "حرق الدهون وبناء العضلات في نفس الوقت",
-"c4_f2": "تخطيط سعرات الثبات وتعديل الماكروز بمرونة",
-"c4_f3": "خطة هجينة بين الكاليثينكس والأوزان الثقيلة",
-"c4_f4": "دمج عادات صحية مستدامة",
-"c4_f5": "تعديل الخطة أسبوعياً حسب التطور",
-"calc_badge": "أداة تفاعلية",
-"calc_title": "حاسبة السعرات والماكروز",
-"calc_subtitle": "أدخل بيانات جسمك لحساب الاحتياج اليومي من السعرات والبروتين.",
-"lbl_gender": "الجنس",
-"opt_male": "ذكر",
-"opt_female": "أنثى",
-"lbl_age": "العمر",
-"lbl_weight": "الوزن الحالي (كجم)",
-"lbl_height": "الطول الحالي (سم)",
-"lbl_goal": "هدف الجسم",
-"goal_shred": "تنشيف (خفض الدهون)",
-"goal_bulk": "تضخيم (بناء عضلات)",
-"goal_recomp": "إعادة تشكيل (بناء عضل وحرق دهون معاً)",
-"lbl_act": "مستوى النشاط اليومي",
-"act_sed": "خامل (عمل مكتبي، حركة قليلة)",
-"act_light": "نشاط خفيف (1-3 تمارين أسبوعياً)",
-"act_mod": "نشاط متوسط (3-5 تمارين شديدة أسبوعياً)",
-"act_very": "نشاط عالي جداً (6+ تمارين شاقة أسبوعياً)",
-"out_tdee": "السعرات الحرارية المقدرة",
-"out_target": "السعرات المستهدفة",
-"out_protein": "البروتين اليومي",
-"out_split": "توزيع الكارب والدهون",
-"out_c_f": "كارب / دهون",
-"btn_send_stats": "أرسل بياناتي عبر الواتساب",
-"pay_badge": "بوابات الدفع",
-"pay_title": "طرق الدفع الآمنة",
-"pay_subtitle": "أسعار ثابتة وواضحة. اختر التحويل البنكي أو اطلب رابط دفع Shopier.",
-"ziraat_sub": "تحويل بنكي مباشر (زراعات بنك)",
-"ziraat_desc": "تحويل مباشر عبر بنك زراعات التركي. يدعم تحويلات EFT/FAST بالليرة التركية. تواصل مع الكوتش منيب لمعرفة تعليمات ورسوم التحويلات الدولية.",
-"bank_holder": "صاحب الحساب:",
-"bank_name": "اسم البنك:",
-"bank_curr": "العملات المدعومة:",
-"btn_iban": "عرض الآيبان وتفاصيل البنك",
-"shopier_sub": "اطلب رابط دفع Shopier",
-"instant_tag": "فوري",
-"shopier_desc": "اطلب من الكوتش منيب رابط الدفع الصحيح عبر Shopier. تختلف البطاقات والعملات والرسوم المتاحة حسب Shopier وبلدك.",
-"sh_f1": "التحقق من البطاقة عبر Shopier، عند توفره",
-"sh_f2": "تختلف البطاقات المقبولة حسب بلدك والبنك المُصدر",
-"sh_f3": "اطلب رابط الدفع عبر واتساب",
-"btn_shopier": "اطلب رابط الدفع عبر SHOPIER",
-"faq_badge": "إجابات واضحة",
-"faq_title": "الأسئلة الشائعة",
-"q1": "كيف يعمل التدريب الشخصي عبر الواتساب؟",
-"a1": "بعد التسجيل، تتواصل مباشرة مع الكوتش منيب على الواتساب. تستلم خطتك التدريبية والغذائية. كل أسبوع ترسل الصور والوزن وفيديوهات التمرين للمراجعة.",
-"q2": "ما هو تدريب الفشل العضلي (HIT)؟",
-"a2": "يعتمد تدريب HIT عادةً على عدد أقل من المجموعات الصعبة، مع أداء مضبوط والاقتراب من الفشل العضلي أو الوصول إليه عند الحاجة. ليس من الضروري الوصول إلى الفشل في كل مجموعة؛ بل يجب تكييف الجهد والحجم التدريبي مع خبرة الشخص وقدرته على التعافي.",
-"q3": "هل يمكنني الاشتراك من خارج تركيا؟",
-"a3": "نعم! الأسعار موحدة لجميع دول العالم، مع أسعار خاصة لتونس (انظر السؤال التالي). يتوفر الدفع عبر Shopier حسب بلدك، كما يمكنك الدفع بالتحويل البنكي.",
-"modal_title": "طلب التدريب الشخصي 1-على-1",
-"modal_sub": "تواصل مباشر مع الكوتش منيب دغفوس",
-"modal_lbl_name": "الاسم الكامل *",
-"modal_lbl_phone": "رقم الواتساب *",
-"modal_lbl_prog": "البرنامج المختار *",
-"modal_lbl_exp": "مستوى الخبرة *",
-"exp_beg": "مبتدئ (< سنة)",
-"exp_int": "متوسط (1-3 سنوات)",
-"exp_adv": "متقدم (+3 سنوات)",
-"modal_lbl_notes": "ملاحظات وتاريخ التدريب",
-"btn_submit_wa": "إرسال الطلب عبر الواتساب",
-"p_choose": "اختر البرنامج",
-"choose_goal": "اختر هدفك الرئيسي",
-"choose_experience": "اختر مستوى خبرتك",
-"none": "لا توجد ملاحظات إضافية",
-"p_choose": "اختر البرنامج",
-"choose_goal": "اختر هدفك الرئيسي",
-"choose_experience": "اختر مستوى خبرتك",
-"none": "لا توجد ملاحظات إضافية",
-"tn_label": "تونس",
-"q4": "هل يحصل العملاء التونسيون على أسعار خاصة؟",
-"a4": "نعم! يحصل العملاء في تونس على خصم 25٪ على الدفعة الأولى: 96.75 ديناراً للشهر الأول من اشتراك VIP (ثم 129 ديناراً شهرياً)، أو 261.75 ديناراً لأي برنامج مدته 12 أسبوعاً (ويُطبَّق السعر العادي 349 ديناراً عند الشراء مستقبلاً). راسل الكوتش منيب عبر واتساب لتأكيد تفاصيل الدفع.",
-"m_gender": "الجنس *",
-"m_age": "العمر *",
-"m_weight": "الوزن الحالي (كجم) *",
-"m_height": "الطول الحالي (سم) *",
-"m_goal": "الهدف الرئيسي *",
-"mg_shred": "خفض الدهون",
-"mg_bulk": "بناء عضلات نظيفة",
-"mg_recomp": "إعادة تشكيل الجسم",
-"p_shred": "بروتوكول التنشيف (12 أسبوعاً – الدفعة الأولى 150$ / ₺7,500 / 261.75 DT)",
-"p_bulk": "مخطط الضخامة (12 أسبوعاً – الدفعة الأولى 150$ / ₺7,500 / 261.75 DT)",
-"p_recomp": "المحافظة وإعادة التشكيل (12 أسبوعاً – الدفعة الأولى 150$ / ₺7,500 / 261.75 DT)",
-"p_month": "اشتراك VIP الشهري (الشهر الأول 56.25$ / ₺2,812.50 / 96.75 DT، ثم السعر العادي)",
-"ph_name": "مثال: أحمد علي",
-"ph_phone": "مثال: +90 5xx xxx xx xx",
-"ph_notes": "أخبر الكوتش منيب عن خبرتك التدريبية أو إصاباتك أو تفضيلاتك الغذائية...",
-"bank_title": "تحويل بنك زراعات",
-"bank_holder_lbl": "اسم صاحب الحساب",
-"iban_lbl": "آيبان زراعات (ليرة / دولار)",
-"close_btn": "إغلاق النافذة",
-"local_iban": "محلي وآيبان",
-"wa_fail": "لم يُفتح؟ ",
-"wa_open": "افتح واتساب",
-"wa_copy": "انسخ التقرير",
-"consent": "أؤكد أن عمري 18 عاماً أو أكثر، وأوافق على فتح رسالة واتساب موجّهة إلى الكوتش منيب تتضمن البيانات التي أدخلتها. أفهم أن عليّ الضغط على «إرسال» داخل واتساب.",
-"f_disc": "تدريب تعليمي فقط وليس نصيحة طبية. استشر طبيبك قبل بدء أي برنامج تدريب أو تغذية. نتائج الحاسبة تقديرية، والنتائج تختلف من شخص لآخر وغير مضمونة. الخدمة للبالغين (18+) فقط.",
-"f_priv": "الخصوصية: لا يحتفظ هذا الموقع ببيانات طلبك. عند المتابعة، يفتح الموقع رسالة واتساب مُعبّأة مسبقاً وموجّهة إلى الكوتش منيب؛ يمكنك مراجعتها ثم تقرر إرسالها بنفسك. بعد ذلك، تخضع الرسالة لسياسة خصوصية واتساب. لا تعمل Google Analytics إلا إذا وافقت على التحليلات.",
-"f_contact": "تواصل عبر واتساب",
-"ck_msg": "نستخدم Google Analytics لفهم كيفية استخدام الموقع. لا يتم تفعيل التحليلات إلا إذا وافقت.",
-"ck_ok": "موافق",
-"ck_no": "رفض",
-"ck_settings": "إعدادات ملفات تعريف الارتباط",
-"t_open": "جاري فتح الواتساب...",
-"t_req": "يرجى ملء جميع الحقول المطلوبة.",
-"t_noreport": "لا يوجد تقرير للنسخ بعد.",
-"t_report": "تم نسخ التقرير!",
-"t_iban": "تم نسخ الآيبان!",
-"t_copied": "تم النسخ!",
-"t_copyfail": "فشل النسخ. حدد النص وانسخه يدوياً.",
-"title": "Mounib Coaching | تحوّل جسدي بتدريب عالي الشدة",
-"close_lbl": "إغلاق",
-"copy_iban": "انسخ الآيبان",
-"menu_lbl": "فتح/إغلاق القائمة",
-"home_lbl": "الصفحة الرئيسية",
-"stat_global": "عالمي",
-"kcal_day": "سعرة/يوم",
-"shopier_title": "الدفع بالبطاقة عبر Shopier",
-"f_rights": "© {y} Mounib Coaching. جميع الحقوق محفوظة. إسطنبول، تركيا."
+const P='905016632500',$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const PROG=['Shred','Lean Bulk','Recomp','VIP Monthly'];
+const L={
+en:{title:"Mounib Coaching | High-Intensity Physique Coaching",nav1:"Programs",nav2:"Calculator",nav3:"FAQ",apply:"Apply now",k:"1-on-1 online coaching",h1:"Build the physique.",h2:"Skip the junk volume.",sub:"Mechanical-failure training, precise nutrition and direct WhatsApp access to Coach Mounib Daghfous.",cta2:"Free macro calculator",s1:"Failure training",s2:"WhatsApp access",s3:"Custom protocols",tick:"HIGH INTENSITY · LOW VOLUME · CUSTOM MACROS · 24/7 WHATSAPP · ",bt:"Welcome offer",bh:"25% off your first payment",bs:"Applies to every program for new clients. Details shared on WhatsApp.",bb:"Claim my discount",ph:"Choose your protocol",ps:"Every plan includes:",i1:"Custom training + nutrition plan",i2:"24/7 WhatsApp access",i3:"Video form checks",i4:"Weekly check-ins",w12:"12 weeks",mo:"Monthly",d1:"Aggressive yet sustainable fat loss with dynamic deficits and refeeds.",d2:"Hypertrophy to failure with a clean calorie surplus.",d3:"Lose fat and build muscle at the same time.",d4:"Rolling month-to-month coaching with weekly plan updates.",pa:"Apply for this plan",pr:"Rates shared on WhatsApp",ch:"Macro calculator",cs:"Estimate your daily targets.",lgn:"Gender",gM:"Male",gF:"Female",la:"Age",lw:"Weight (kg)",lh:"Height (cm)",lg:"Goal",g1:"Shred",g2:"Bulk",g3:"Recomp",lac:"Activity",ac1:"Low (desk job)",ac2:"Moderate (3-5 sessions)",ac3:"High (6+ sessions)",rt:"TDEE kcal",rg:"Target kcal",rp:"Protein",rc:"Carbs / Fats",send:"Send my stats on WhatsApp",fh:"Questions",q1:"How does the coaching work?",a1:"After you apply, Coach Mounib builds your plan on WhatsApp. Each week you send photos, weight and training videos for review.",q2:"What is mechanical-failure (HIT) training?",a2:"Fewer sets taken to true failure with strict control: a strong stimulus, less junk volume and easier recovery.",q3:"Can I join from outside Turkey?",a3:"Yes. Coaching is fully online and open worldwide.",q4:"Are there special rates for Tunisia?",a4:"Yes, Tunisian clients get special local rates. Message Coach Mounib on WhatsApp for details.",payh:"Payment",pays:"Rates are shared on WhatsApp. Pay by bank transfer or card once your spot is confirmed.",bank:"Bank transfer (Ziraat)",copy:"Copy IBAN",shop:"Pay by card",fh2:"Apply for coaching",fn:"Full name",fphone:"WhatsApp number",fprog:"Program",fnotes:"Goals, injuries, notes",cons:"I am 18+, fit to train, and agree to send these details to Coach Mounib via WhatsApp.",send2:"Send application on WhatsApp",close:"Close",disc:"Educational coaching, not medical advice. See a doctor before starting any program. Results vary and are not guaranteed. Adults 18+ only.",priv:"Your details go only to Coach Mounib via WhatsApp and are not stored on this site.",rights:"© {y} Mounib Coaching · Istanbul",ck:"We use anonymous analytics cookies.",ok:"Accept",no:"Decline",copied:"Copied"},
+fr:{title:"Mounib Coaching | Coaching physique haute intensité",nav1:"Programmes",nav2:"Calculateur",nav3:"FAQ",apply:"Postuler",k:"Coaching en ligne 1-à-1",h1:"Construisez votre physique.",h2:"Zéro volume inutile.",sub:"Entraînement à l'échec musculaire, nutrition précise et accès direct sur WhatsApp à Coach Mounib Daghfous.",cta2:"Calculateur de macros gratuit",s1:"Entraînement à l'échec",s2:"Accès WhatsApp",s3:"Protocoles sur mesure",tick:"HAUTE INTENSITÉ · PEU DE VOLUME · MACROS SUR MESURE · WHATSAPP 24/7 · ",bt:"Offre de bienvenue",bh:"25 % de réduction sur votre premier paiement",bs:"Valable sur tous les programmes pour les nouveaux clients. Détails communiqués sur WhatsApp.",bb:"Profiter de la réduction",ph:"Choisissez votre protocole",ps:"Chaque offre inclut :",i1:"Plan d'entraînement + nutrition sur mesure",i2:"Accès WhatsApp 24/7",i3:"Vérification vidéo de la technique",i4:"Bilans hebdomadaires",w12:"12 semaines",mo:"Mensuel",d1:"Perte de gras rapide mais durable, avec déficits dynamiques et refeeds.",d2:"Hypertrophie jusqu'à l'échec avec un surplus calorique propre.",d3:"Perdez du gras et prenez du muscle en même temps.",d4:"Coaching mois par mois avec mise à jour hebdomadaire du plan.",pa:"Postuler à ce plan",pr:"Tarifs communiqués sur WhatsApp",ch:"Calculateur de macros",cs:"Estimez vos besoins quotidiens.",lgn:"Sexe",gM:"Homme",gF:"Femme",la:"Âge",lw:"Poids (kg)",lh:"Taille (cm)",lg:"Objectif",g1:"Sèche",g2:"Prise de masse",g3:"Recomp",lac:"Activité",ac1:"Faible (travail de bureau)",ac2:"Modérée (3-5 séances)",ac3:"Élevée (6+ séances)",rt:"TDEE kcal",rg:"Cible kcal",rp:"Protéines",rc:"Glucides / Lipides",send:"Envoyer mes données sur WhatsApp",fh:"Questions",q1:"Comment fonctionne le coaching ?",a1:"Après votre candidature, Coach Mounib construit votre plan sur WhatsApp. Chaque semaine, vous envoyez photos, poids et vidéos pour analyse.",q2:"Qu'est-ce que l'entraînement à l'échec (HIT) ?",a2:"Moins de séries, menées jusqu'à l'échec réel avec un contrôle strict : stimulus fort, moins de volume inutile, meilleure récupération.",q3:"Puis-je m'inscrire hors de Turquie ?",a3:"Oui. Le coaching est 100 % en ligne et ouvert au monde entier.",q4:"Y a-t-il des tarifs spéciaux pour la Tunisie ?",a4:"Oui, les clients tunisiens bénéficient de tarifs locaux spéciaux. Écrivez à Coach Mounib sur WhatsApp pour les détails.",payh:"Paiement",pays:"Les tarifs sont communiqués sur WhatsApp. Payez par virement ou par carte une fois votre place confirmée.",bank:"Virement bancaire (Ziraat)",copy:"Copier l'IBAN",shop:"Payer par carte",fh2:"Candidature au coaching",fn:"Nom complet",fphone:"Numéro WhatsApp",fprog:"Programme",fnotes:"Objectifs, blessures, remarques",cons:"J'ai 18 ans ou plus, je suis apte à m'entraîner et j'accepte d'envoyer ces informations à Coach Mounib via WhatsApp.",send2:"Envoyer ma candidature sur WhatsApp",close:"Fermer",disc:"Coaching éducatif, pas un avis médical. Consultez un médecin avant tout programme. Les résultats varient et ne sont pas garantis. Réservé aux adultes (18+).",priv:"Vos informations sont transmises uniquement à Coach Mounib via WhatsApp et ne sont pas stockées sur ce site.",rights:"© {y} Mounib Coaching · Istanbul",ck:"Nous utilisons des cookies d'analyse anonymes.",ok:"Accepter",no:"Refuser",copied:"Copié"},
+ar:{title:"Mounib Coaching | تحوّل جسدي بتدريب عالي الشدة",nav1:"البرامج",nav2:"الحاسبة",nav3:"الأسئلة",apply:"قدّم الآن",k:"تدريب أونلاين 1-على-1",h1:"ابنِ جسمك.",h2:"بلا حجم تدريب ضائع.",sub:"تدريب حتى الفشل العضلي، تغذية دقيقة، وتواصل مباشر عبر واتساب مع الكوتش منير دغفوس.",cta2:"حاسبة الماكروز المجانية",s1:"تدريب حتى الفشل",s2:"تواصل واتساب",s3:"برامج مخصصة",tick:"شدة عالية · حجم أقل · ماكروز مخصصة · واتساب 24/7 · ",bt:"عرض الترحيب",bh:"خصم 25% على دفعتك الأولى",bs:"ينطبق على جميع البرامج للعملاء الجدد. التفاصيل تُرسل عبر واتساب.",bb:"احصل على الخصم",ph:"اختر برنامجك",ps:"كل برنامج يشمل:",i1:"خطة تدريب وتغذية مخصصة",i2:"تواصل واتساب 24/7",i3:"فحص التكنيك بالفيديو",i4:"متابعة أسبوعية",w12:"12 أسبوعاً",mo:"شهري",d1:"حرق دهون قوي ومستدام مع عجز حراري ديناميكي ووجبات إعادة تعبئة.",d2:"تضخيم حتى الفشل العضلي مع فائض سعرات نظيف.",d3:"احرق الدهون وابنِ العضلات في نفس الوقت.",d4:"تدريب شهري مرن مع تحديث أسبوعي للخطة.",pa:"قدّم لهذا البرنامج",pr:"الأسعار تُرسل عبر واتساب",ch:"حاسبة الماكروز",cs:"قدّر احتياجك اليومي.",lgn:"الجنس",gM:"ذكر",gF:"أنثى",la:"العمر",lw:"الوزن (كجم)",lh:"الطول (سم)",lg:"الهدف",g1:"تنشيف",g2:"تضخيم",g3:"إعادة تشكيل",lac:"النشاط",ac1:"منخفض (عمل مكتبي)",ac2:"متوسط (3-5 حصص)",ac3:"عالٍ (6+ حصص)",rt:"السعرات اليومية",rg:"السعرات المستهدفة",rp:"البروتين",rc:"كارب / دهون",send:"أرسل بياناتي عبر واتساب",fh:"أسئلة",q1:"كيف يعمل التدريب؟",a1:"بعد تقديمك، يُعدّ لك الكوتش منير خطتك عبر واتساب. كل أسبوع ترسل الصور والوزن وفيديوهات التمرين للمراجعة.",q2:"ما هو تدريب الفشل العضلي (HIT)؟",a2:"مجموعات أقل تُؤدى حتى الفشل الحقيقي بتحكم صارم: تحفيز قوي، حجم ضائع أقل، واستشفاء أسهل.",q3:"هل يمكنني الاشتراك من خارج تركيا؟",a3:"نعم. التدريب أونلاين بالكامل ومتاح لجميع الدول.",q4:"هل توجد أسعار خاصة لتونس؟",a4:"نعم، يحصل العملاء التونسيون على أسعار محلية خاصة. راسل الكوتش منير عبر واتساب للتفاصيل.",payh:"الدفع",pays:"الأسعار تُرسل عبر واتساب. ادفع بتحويل بنكي أو ببطاقة بعد تأكيد مقعدك.",bank:"تحويل بنكي (زراعات)",copy:"نسخ الآيبان",shop:"الدفع بالبطاقة",fh2:"طلب التدريب",fn:"الاسم الكامل",fphone:"رقم واتساب",fprog:"البرنامج",fnotes:"الأهداف، الإصابات، ملاحظات",cons:"عمري 18 عاماً أو أكثر، وأنا لائق للتمرين، وأوافق على إرسال هذه البيانات إلى الكوتش منير عبر واتساب.",send2:"أرسل الطلب عبر واتساب",close:"إغلاق",disc:"تدريب تعليمي وليس نصيحة طبية. استشر طبيباً قبل بدء أي برنامج. النتائج تختلف وغير مضمونة. للبالغين (18+) فقط.",priv:"بياناتك تُرسل فقط إلى الكوتش منير عبر واتساب ولا تُخزَّن على هذا الموقع.",rights:"© {y} Mounib Coaching · إسطنبول",ck:"نستخدم ملفات تحليلات مجهولة.",ok:"موافق",no:"رفض",copied:"تم النسخ"}};
+let lang='en',gender='male';
+const t=k=>L[lang][k]??L.en[k]??'';
+$('#pg').innerHTML=PROG.slice(0,4).map((n,i)=>`<article class="card r"><span class="num">0${i+1}</span><span class="dur" data-i="${i<3?'w12':'mo'}"></span><h3>${n}</h3><p data-i="d${i+1}"></p><small class="ask" data-i="pr"></small><button class="btn" onclick="openApply(${i})" data-i="pa"></button></article>`).join('');
+function setLang(l){
+  if(!L[l])return;lang=l;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+  $$('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});
+  $('#yr').textContent=t('rights').replace('{y}',new Date().getFullYear());
+  const s=$('#f_prog'),cur=s.selectedIndex;
+  s.innerHTML=PROG.map((n,i)=>`<option value="${n}">${n}</option>`).join('');s.selectedIndex=Math.max(cur,0);
+  $$('.lg button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  document.title=t('title');calc();
+  try{localStorage.setItem('mc-lang',l)}catch(e){}
 }
-};
-Object.values(translations).forEach(t => { t.f_rights = t.f_rights.replace('{y}', new Date().getFullYear()); });
-
-function setLanguage(lang) {
-  if (!Object.prototype.hasOwnProperty.call(translations, lang)) return;
-  currentLanguage = lang;
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  document.querySelectorAll('[data-i18n]').forEach((el) => {
-    const t = translations[lang]?.[el.getAttribute('data-i18n')];
-    if (typeof t === 'string') el.textContent = t;
-  });
-  ['en','fr','ar'].forEach((l) => {
-    const a = l === lang;
-    const d = document.getElementById(`lang-btn-${l}`), m = document.getElementById(`lang-btn-mob-${l}`);
-    if (d) { d.className = a ? 'px-2.5 py-1 rounded-lg text-amberGlow bg-amberGlow/10 transition-colors' : 'px-2.5 py-1 rounded-lg text-gray-400 hover:text-white transition-colors'; d.setAttribute('aria-pressed', String(a)); }
-    if (m) { m.className = a ? 'px-2 py-0.5 rounded text-amberGlow bg-amberGlow/10' : 'px-2 py-0.5 rounded text-gray-400'; m.setAttribute('aria-pressed', String(a)); }
-  });
-  updateCalculator();
+function calc(){
+  const v=i=>+$('#'+i).value,a=v('ag'),w=v('wt'),h=v('ht'),f=v('ac'),g=$('#gl').value;
+  $('#agv').textContent=a;$('#wtv').textContent=w;$('#htv').textContent=h;
+  const tdee=Math.round((10*w+6.25*h-5*a+(gender==='male'?5:-161))*f);
+  let tg=g==='shred'?tdee-Math.min(500,Math.round(tdee*.2)):g==='bulk'?tdee+300:tdee;
+  tg=Math.max(gender==='male'?1500:1200,tg);
+  const pr=Math.round(w*(w>100?2:2.2)),fat=Math.max(Math.round(tg*.25/9),Math.round(w*.6)),cb=Math.max(0,Math.round((tg-pr*4-fat*9)/4));
+  $('#r1').textContent=tdee.toLocaleString('en-US');$('#r2').textContent=tg.toLocaleString('en-US');
+  $('#r3').textContent=pr+'g';$('#r4').textContent=cb+'g / '+fat+'g';
 }
-function toggleMobileMenu(forceClose = false) {
-  const menu = document.getElementById('mobile-menu'), button = document.getElementById('mobile-menu-toggle'), icon = document.getElementById('mobile-menu-icon');
-  if (!menu) return;
-  const open = forceClose ? false : menu.classList.contains('hidden');
-  menu.classList.toggle('hidden', !open);
-  if (open) { menu.classList.remove('menu-animating'); void menu.offsetWidth; menu.classList.add('menu-animating'); } else menu.classList.remove('menu-animating');
-  if (button) button.setAttribute('aria-expanded', String(open));
-  if (icon) icon.className = open ? 'fas fa-times text-xl' : 'fas fa-bars text-xl';
+function wa(m){window.open('https://wa.me/'+P+'?text='+encodeURIComponent(m),'_blank','noopener');try{gtag('event','generate_lead',{method:'whatsapp'})}catch(e){}}
+function sendStats(){
+  calc();
+  wa(`MOUNIB COACHING - MACRO REPORT\nGender: ${gender}\nAge: ${$('#ag').value} | Weight: ${$('#wt').value} kg | Height: ${$('#ht').value} cm\nGoal: ${$('#gl').value}\nTDEE: ${$('#r1').textContent} kcal | Target: ${$('#r2').textContent} kcal\nProtein: ${$('#r3').textContent} | Carbs/Fats: ${$('#r4').textContent}\n\nCoach Mounib, I calculated my stats on your site and would like to get started!`);
 }
-function setCalcGender(gender) {
-  if (!['male','female'].includes(gender)) return;
-  currentGender = gender;
-  const m = document.getElementById('calc-gender-male'), f = document.getElementById('calc-gender-female');
-  if (!m || !f) return;
-  const base = ' font-bold text-sm flex items-center justify-center gap-2';
-  m.className = 'py-3 rounded-xl border ' + (gender === 'male' ? 'border-amberGlow bg-amberGlow/10 text-white' : 'border-white/10 bg-surfaceLight text-gray-400') + base;
-  f.className = 'py-3 rounded-xl border ' + (gender === 'female' ? 'border-pink-500 bg-pink-500/10 text-white' : 'border-white/10 bg-surfaceLight text-gray-400') + base;
-  m.setAttribute('aria-pressed', String(gender === 'male')); f.setAttribute('aria-pressed', String(gender === 'female'));
-  updateCalculator();
-}
-function updateCalculator() { /* refined in the fixes block below */
-  const g = (id) => document.getElementById(id);
-  const age = +g('calc-age').value, w = +g('calc-weight').value, h = +g('calc-height').value, act = +g('calc-activity').value, goal = g('calc-goal').value;
-  const tdee = Math.round((10*w + 6.25*h - 5*age + (currentGender === 'male' ? 5 : -161)) * act);
-  const t = Math.max(1200, goal === 'shred' ? tdee - 500 : goal === 'bulk' ? tdee + 300 : tdee);
-  g('res-tdee').textContent = tdee.toLocaleString(); g('res-target').textContent = t.toLocaleString();
-}
-function sendMacroReportWhatsApp() {
-  updateCalculator();
-  const v = (id) => document.getElementById(id).value, tx = (id) => document.getElementById(id).textContent;
-  const age = v('calc-age'), weight = v('calc-weight'), height = v('calc-height');
-  const goalText = document.getElementById('calc-goal').selectedOptions[0].text;
-  const tdee = tx('res-tdee'), target = tx('res-target'), protein = tx('res-protein'), split = tx('res-split');
-  if (currentLanguage === 'fr') {
-    currentReportText = `📊 *MOUNIB COACHING - RAPPORT MACROS & TDEE*\n--------------------------------------\n⚧ *Sexe :* ${currentGender === 'male' ? 'Homme' : 'Femme'}\n🎂 *Âge :* ${age}\n⚖️ *Poids :* ${weight} kg | 📏 *Taille :* ${height} cm\n🎯 *Objectif :* ${goalText}\n--------------------------------------\n🔥 *TDEE estimé :* ${tdee} kcal/jour\n🎯 *Calories cibles :* ${target} kcal/jour\n🥩 *Protéines cibles :* ${protein}\n🍚 *Glucides / Lipides :* ${split}\n--------------------------------------\nCoach Mounib, j’ai calculé mes macros sur votre site et je voudrais commencer le coaching !`;
-  } else if (currentLanguage === 'ar') {
-    currentReportText = `📊 *MOUNIB COACHING - تقرير السعرات والماكروز*\n--------------------------------------\n⚧ *الجنس:* ${currentGender === 'male' ? 'ذكر' : 'أنثى'}\n🎂 *العمر:* ${age}\n⚖️ *الوزن:* ${weight} كجم | 📏 *الطول:* ${height} سم\n🎯 *الهدف:* ${goalText}\n--------------------------------------\n🔥 *احتياج السعرات (TDEE):* ${tdee} سعرة/يوم\n🎯 *السعرات المستهدفة:* ${target} سعرة/يوم\n🥩 *البروتين اليومي:* ${protein}\n🍚 *توزيع الكارب والدهون:* ${split}\n--------------------------------------\nكوتش منيب، قمت بحساب بياناتي على الموقع وأود البدء في التدريب!`;
-  } else {
-    currentReportText = `📊 *MOUNIB COACHING - MACRO & TDEE REPORT*\n--------------------------------------\n⚧ *Gender:* ${currentGender.toUpperCase()}\n🎂 *Age:* ${age} yrs\n⚖️ *Weight:* ${weight} kg | 📏 *Height:* ${height} cm\n🎯 *Goal:* ${goalText}\n--------------------------------------\n🔥 *TDEE Estimate:* ${tdee} kcal/day\n🎯 *Daily Calorie Target:* ${target} kcal/day\n🥩 *Protein Target:* ${protein}\n🍚 *Carbs / Fats Split:* ${split}\n--------------------------------------\nCoach Mounib, I calculated my stats on your site and would like to get started!`;
-  }
-  openWhatsApp(currentReportText);
-}
-function submitCoachingApplication(event) {
-  event.preventDefault();
-  const form = document.getElementById('coaching-form');
-  if (!form.reportValidity()) return;
-  const v = (id) => document.getElementById(id).value;
-  const name = v('app-name').trim(), age = v('app-age'), phone = v('app-phone').trim(), weight = v('app-weight'), height = v('app-height');
-  const program = v('app-program'), goal = v('app-goal'), exp = v('app-exp'), notes = v('app-notes').trim() || (translations[currentLanguage]?.none || 'None');
-  const gi = document.querySelector('input[name="app-gender"]:checked'), gender = gi ? gi.value : 'Not specified';
-  if (!name || !phone || !gender) { showToast('Please complete all required fields.', 'error'); return; }
-  const L = '--------------------------------------\n';
-  if (currentLanguage === 'fr') {
-    currentReportText = `💪 *CANDIDATURE COACHING 1-À-1 - MOUNIB COACHING*\n${L}👤 *Nom :* ${name}\n⚧ *Sexe :* ${gender === 'Male' ? 'Homme' : 'Femme'}\n🎂 *Âge :* ${age}\n📱 *WhatsApp :* ${phone}\n📌 *Programme choisi :* ${program}\n🎯 *Objectif principal :* ${goal}\n🏋️ *Expérience :* ${exp}\n⚖️ *Poids :* ${weight} kg | 📏 *Taille :* ${height} cm\n📝 *Notes :* ${notes}\n${L}Prêt à commencer l’entraînement avec Coach Mounib !`;
-  } else if (currentLanguage === 'ar') {
-    currentReportText = `💪 *طلب تدريب شخصي 1-على-1 - MOUNIB COACHING*\n${L}👤 *الاسم:* ${name}\n⚧ *الجنس:* ${gender === 'Male' ? 'ذكر' : 'أنثى'}\n🎂 *العمر:* ${age}\n📱 *الواتساب:* ${phone}\n📌 *البرنامج المختار:* ${program}\n🎯 *الهدف الرئيسي:* ${goal}\n🏋️ *الخبرة:* ${exp}\n⚖️ *الوزن:* ${weight} كجم | 📏 *الطول:* ${height} سم\n📝 *ملاحظات:* ${notes}\n${L}جاهز للبدء في التدريب مع الكوتش منيب!`;
-  } else {
-    currentReportText = `💪 *NEW COACHING APPLICATION - MOUNIB COACHING*\n${L}👤 *Name:* ${name}\n⚧ *Gender:* ${gender}\n🎂 *Age:* ${age}\n📱 *WhatsApp:* ${phone}\n📌 *Selected Program:* ${program}\n🎯 *Primary Goal:* ${goal}\n🏋️ *Experience:* ${exp}\n⚖️ *Weight:* ${weight} kg | 📏 *Height:* ${height} cm\n📝 *Notes:* ${notes}\n${L}Ready to start training with Coach Mounib!`;
-  }
-  openWhatsApp(currentReportText);
-}
-function openWhatsApp(message) { /* refined in the fixes block below */
-  currentReportText = message;
-  window.open(`https://wa.me/${COACH_PHONE}?text=${encodeURIComponent(message)}`, '_blank');
-}
-async function copyFormattedReport() {
-  if (!currentReportText) { showToast('There is no report to copy yet.', 'error'); return; }
-  await copyToClipboard(currentReportText, 'Report copied!');
-}
-function selectProgram(name) {
-  const s = document.getElementById('app-program');
-  if ([...s.options].some((o) => o.value === name)) s.value = name;
-  openModal();
-}
-function openModal() { document.getElementById('app-modal')?.classList.remove('opacity-0', 'pointer-events-none'); } /* refined below */
-function closeModal() { document.getElementById('app-modal')?.classList.add('opacity-0', 'pointer-events-none'); }
-function openBankDetails() { document.getElementById('bank-modal')?.classList.remove('opacity-0', 'pointer-events-none'); }
-function closeBankModal() { document.getElementById('bank-modal')?.classList.add('opacity-0', 'pointer-events-none'); }
-function toggleFaq(n) {
-  const a = document.getElementById(`faq-ans-${n}`), i = document.getElementById(`faq-icon-${n}`), b = a?.previousElementSibling;
-  if (!a) return;
-  const opening = a.classList.contains('hidden');
-  a.classList.toggle('hidden', !opening);
-  if (i) i.classList.toggle('rotate-180', opening);
-  if (b) b.setAttribute('aria-expanded', String(opening));
-}
-async function copyToClipboard(value, message = 'Copied to clipboard!') {
-  try {
-    if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(String(value));
-    else {
-      const t = document.createElement('textarea'); t.value = String(value); t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0';
-      document.body.appendChild(t); t.select(); const ok = document.execCommand('copy'); t.remove();
-      if (!ok) throw new Error('Clipboard copy was blocked');
-    }
-    showToast(message, 'success'); return true;
-  } catch (e) { console.error('Clipboard error:', e); showToast('Copy failed. Please select and copy the text manually.', 'error'); return false; }
-}
-let toastTimeout;
-function showToast(message, type = 'info') {
-  const toast = document.getElementById('toast'), msg = document.getElementById('toast-message'), icon = document.getElementById('toast-icon');
-  if (!toast || !msg) return;
-  msg.textContent = message;
-  if (icon) icon.className = type === 'success' ? 'fas fa-check-circle text-green-400 text-xl' : type === 'error' ? 'fas fa-exclamation-circle text-red-400 text-xl' : 'fas fa-info-circle text-amberGlow text-xl';
-  toast.classList.remove('translate-x-full'); clearTimeout(toastTimeout);
-  toastTimeout = setTimeout(() => toast.classList.add('translate-x-full'), 3500);
-}
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeModal(); closeBankModal(); toggleMobileMenu(true); } });
-document.addEventListener('DOMContentLoaded', () => { updateCalculator(); setLanguage(currentLanguage); });
-</script>
-<script>
-(() => {
-  const initMotion = () => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const targets = new Set([...document.querySelectorAll('body > section, body > footer, section > .container, section > .max-w-7xl'), ...document.querySelectorAll('.glass-card, .glass-card-amber')]);
-    targets.forEach((el) => { if (!el.closest('#app-modal, #bank-modal, header, #toast')) el.classList.add('motion-reveal'); });
-    document.querySelectorAll('.grid').forEach((grid) => [...grid.children].forEach((child, i) => {
-      const c = child.querySelector('.glass-card, .glass-card-amber') || child;
-      if (c.classList.contains('motion-reveal')) c.dataset.motionDelay = String((i % 4) + 1);
-    }));
-    if (!('IntersectionObserver' in window)) { document.querySelectorAll('.motion-reveal').forEach((el) => el.classList.add('is-visible')); return; }
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: '0px 0px -45px 0px' });
-    document.querySelectorAll('.motion-reveal').forEach((el) => io.observe(el));
-  };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initMotion, { once: true }); else initMotion();
-})();
-</script>
-<style id="fixes-css">
-header.glass-card:hover{transform:none}
-.motion-reveal.is-visible{transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .55s ease,border-color .4s ease}
-.glass-card.motion-reveal.is-visible:hover,.glass-card-amber.motion-reveal.is-visible:hover{transform:translateY(-4px)}
-:focus-visible{outline:2px solid #f59e0b;outline-offset:2px}
-.peer:focus-visible+div{outline:2px solid #f59e0b;outline-offset:2px}
-.text-gray-500{color:#9ca3af}.text-\[10px\]{font-size:.7rem}
-[dir=rtl] body{font-family:Tahoma,"Segoe UI",system-ui,sans-serif}
-[dir=rtl] *{letter-spacing:0!important}
-[dir=rtl] h1{line-height:1.35!important}
-[dir=rtl] .text-left{text-align:right}
-[dir=rtl] .right-4{right:auto;left:1rem}
-[dir=rtl] .ml-2{margin-left:0;margin-right:.5rem}
-[dir=rtl] .fa-arrow-right{transform:scaleX(-1)}
-.fx-bar{position:fixed;left:50%;transform:translateX(-50%);z-index:60;display:flex;flex-wrap:wrap;gap:.5rem .75rem;align-items:center;justify-content:center;width:max-content;max-width:calc(100vw - 1.5rem);padding:.75rem 1rem;border-radius:.75rem;background:#171717;border:1px solid rgba(245,158,11,.4);color:#f3f4f6;font-size:.8rem;box-shadow:0 0 25px rgba(245,158,11,.25)}
-.fx-bar[hidden]{display:none}
-#fx-wa{bottom:5.5rem}#fx-ck{bottom:1rem}
-.fx-btn{padding:.4rem .8rem;border-radius:.5rem;font-weight:700;font-size:.75rem;background:#f59e0b;color:#0d0d0d;text-decoration:none}
-.fx-btn.alt{background:#262626;color:#fff;border:1px solid rgba(255,255,255,.1)}
-</style>
-<script id="fixes-js">
-(() => {
-'use strict';
-const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const LANGS = ['en', 'fr', 'ar'];
-const shopierLink = $('#shopier-link');
-const shopierMessages = {
-  en: 'Hello Coach Mounib, please send me the Shopier checkout link for my coaching program.',
-  fr: 'Bonjour Coach Mounib, pourriez-vous m’envoyer le lien de paiement Shopier pour mon programme de coaching ?',
-  ar: 'مرحباً كوتش منيب، من فضلك أرسل لي رابط الدفع عبر Shopier الخاص ببرنامج التدريب.'
-};
-const updateShopierLink = () => {
-  if (shopierLink) shopierLink.href = 'https://wa.me/' + COACH_PHONE + '?text=' + encodeURIComponent(shopierMessages[currentLanguage] || shopierMessages.en);
-};
-const T = k => (translations[currentLanguage] || {})[k] ?? translations.en[k] ?? '';
-
-/* ---------- 1. Translations (new keys + corrections) ---------- */
-
-
-/* ---------- 2. DOM preparation ---------- */
-const tag = (el, k) => el && el.setAttribute('data-i18n', k);
-const lab = id => document.getElementById(id)?.parentElement.querySelector('label');
-tag($('#coaching-form label[data-i18n=lbl_gender]'), 'm_gender');
-tag(lab('app-age'), 'm_age'); tag(lab('app-weight'), 'm_weight'); tag(lab('app-height'), 'm_height'); tag(lab('app-goal'), 'm_goal');
-$$('#app-goal option').forEach((o, i) => tag(o, ['mg_shred', 'mg_bulk', 'mg_recomp'][i]));
-$$('#app-program option').forEach((o, i) => tag(o, ['p_shred', 'p_bulk', 'p_recomp', 'p_month'][i]));
-[['app-name', 'ph_name'], ['app-phone', 'ph_phone'], ['app-notes', 'ph_notes']].forEach(([id, k]) => document.getElementById(id)?.setAttribute('data-i18n-ph', k));
-tag($('#bank-modal-title'), 'bank_title');
-const bl = $$('#bank-modal .text-gray-400.block'); tag(bl[0], 'bank_holder_lbl'); tag(bl[1], 'iban_lbl');
-tag($$('#bank-modal button').pop(), 'close_btn');
-tag($$('#payment span').find(s => s.textContent.trim() === 'Local & IBAN'), 'local_iban');
-$$('#app-modal > div > button, #bank-modal > div > button').forEach(b => b.setAttribute('data-i18n-al', 'close_lbl'));
-$('#bank-modal button[onclick^=copyToClipboard]')?.setAttribute('data-i18n-al', 'copy_iban');
-$('#mobile-menu-toggle')?.setAttribute('data-i18n-al', 'menu_lbl');
-$('header a[href="#"]')?.setAttribute('data-i18n-al', 'home_lbl');
-[['en', 'English'], ['fr', 'Français'], ['ar', 'العربية']].forEach(([c, n]) => ['lang-btn-', 'lang-btn-mob-'].forEach(p => {
-  const b = document.getElementById(p + c); if (b) { b.type = 'button'; b.setAttribute('aria-label', n); b.lang = c; }
-}));
-$('#app-fallback-box')?.remove();
-const toast = $('#toast'); toast?.setAttribute('role', 'status'); toast?.setAttribute('aria-live', 'polite');
-
-/* labels -> controls, ranges, minimum age 18 */
-$$('input[id],select[id],textarea[id]').forEach(el => {
-  if (el.type === 'radio' || el.type === 'checkbox') return;
-  const lb = el.closest('div')?.querySelector('label'); if (lb && !lb.htmlFor) lb.htmlFor = el.id;
+function openApply(i){$('#f_prog').selectedIndex=i;dlg.showModal()}
+$('#af').addEventListener('submit',e=>{
+  e.preventDefault();const v=i=>$('#'+i).value.trim();
+  wa(`NEW COACHING APPLICATION\nName: ${v('f_name')}\nWhatsApp: ${v('f_phone')}\nProgram: ${v('f_prog')}\nAge: ${v('f_age')} | Weight: ${v('f_w')} kg | Height: ${v('f_h')} cm\nNotes: ${v('f_notes')||'None'}\n\nReady to start training with Coach Mounib!`);
+  dlg.close();
 });
-const rng = (id, mn, mx) => { const e = document.getElementById(id); if (e) { e.min = mn; e.max = mx; } };
-rng('calc-age', 18, 80); rng('calc-weight', 40, 200); rng('calc-height', 140, 220); rng('app-age', 18, 80);
-[1.2, 1.375, 1.55, 1.725].forEach((v, i) => { const o = $$('#calc-activity option')[i]; if (o) o.value = v; }); /* HIT = low volume: gentler multipliers */
-
-/* consent checkbox */
-const consent = document.createElement('label');
-consent.className = 'flex items-start gap-3 text-xs text-gray-300 cursor-pointer';
-consent.innerHTML = '<input type="checkbox" id="app-consent" required class="mt-0.5 h-4 w-4 accent-amberGlow shrink-0"><span data-i18n="consent"></span>';
-$('#app-submit-btn')?.before(consent);
-
-/* footer: disclaimer, privacy, contact, live year */
-const foot = $('footer .max-w-7xl'), fp = $('footer p');
-if (fp) fp.setAttribute('data-i18n', 'f_rights');
-if (foot && fp) {
-  const d = document.createElement('div');
-  d.className = 'max-w-2xl mx-auto mt-4 mb-4 space-y-2 text-[11px] text-gray-400 leading-relaxed';
-  d.innerHTML = '<p data-i18n="f_disc"></p><p data-i18n="f_priv"></p><a class="inline-block text-amberGlow underline" target="_blank" rel="noopener noreferrer" href="https://wa.me/' + COACH_PHONE + '" data-i18n="f_contact"></a><button type="button" id="ck-settings" class="inline-block text-amberGlow underline ms-3" data-i18n="ck_settings"></button>';
-  fp.before(d);
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+async function cp(){
+  const txt=$('#ibn').textContent,b=$('#cpb');
+  try{await navigator.clipboard.writeText(txt)}catch(e){const r=document.createRange();r.selectNode($('#ibn'));getSelection().removeAllRanges();getSelection().addRange(r)}
+  b.textContent=t('copied');setTimeout(()=>{b.textContent=t('copy')},1800);
 }
-
-/* floating bars: WhatsApp fallback + cookie consent */
-const mk = (id, html) => { const e = document.createElement('div'); e.id = id; e.className = 'fx-bar'; e.hidden = true; e.setAttribute('role', 'status'); e.innerHTML = html; document.body.append(e); return e; };
-const waBar = mk('fx-wa', '<span data-i18n="wa_fail"></span><a id="fx-wa-link" class="fx-btn" target="_blank" rel="noopener noreferrer" data-i18n="wa_open"></a><button type="button" class="fx-btn alt" onclick="copyFormattedReport()" data-i18n="wa_copy"></button>');
-const ckBar = mk('fx-ck', '<span data-i18n="ck_msg"></span><button type="button" class="fx-btn" id="fx-ck-ok" data-i18n="ck_ok"></button><button type="button" class="fx-btn alt" id="fx-ck-no" data-i18n="ck_no"></button>');
-$('#ck-settings')?.addEventListener('click', () => { ckBar.hidden = false; });
-let analyticsLoaded = false;
-window.mcAnalyticsAllowed = false;
-const loadAnalytics = () => {
-  window.mcAnalyticsAllowed = true;
-  if (analyticsLoaded) return;
-  analyticsLoaded = true;
-  gtag('js', new Date());
-  gtag('config', 'G-WMXN074699');
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtag/js?id=G-WMXN074699';
-  document.head.appendChild(script);
-};
-const consentGA = v => {
-  try { gtag('consent', 'update', { analytics_storage: v }); } catch (e) {}
-  if (v === 'granted') loadAnalytics();
-  else window.mcAnalyticsAllowed = false;
-};
-let ck = null; try { ck = localStorage.getItem('mc-ck'); } catch (e) {}
-if (ck === 'granted' || ck === 'denied') consentGA(ck); else ckBar.hidden = false;
-[['ok', 'granted'], ['no', 'denied']].forEach(([s, v]) => document.getElementById('fx-ck-' + s).addEventListener('click', () => {
-  try { localStorage.setItem('mc-ck', v); } catch (e) {} consentGA(v); ckBar.hidden = true;
-}));
-
-/* ---------- 3. Language: wrap setLanguage, auto-detect, persist, placeholders, aria ---------- */
-let saved = null; try { saved = localStorage.getItem('mc-lang'); } catch (e) {}
-const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
-currentLanguage = LANGS.includes(saved) ? saved : LANGS.includes(nav) ? nav : 'en';
-const _sl = setLanguage;
-setLanguage = function (l) {
-  if (!LANGS.includes(l)) return;
-  _sl(l);
-  updateShopierLink();
-  $$('[data-i18n-ph]').forEach(e => { e.placeholder = T(e.dataset.i18nPh); });
-  $$('[data-i18n-al]').forEach(e => e.setAttribute('aria-label', T(e.dataset.i18nAl)));
-  document.title = T('title');
-  try { localStorage.setItem('mc-lang', l); } catch (e) {}
-};
-const toastKeys = { 'Please complete all required fields.': 't_req', 'There is no report to copy yet.': 't_noreport', 'Report copied!': 't_report', 'IBAN Copied!': 't_iban', 'Copied to clipboard!': 't_copied', 'Copy failed. Please select and copy the text manually.': 't_copyfail' };
-const _st = showToast;
-showToast = (m, t) => _st(toastKeys[m] ? T(toastKeys[m]) : m, t);
-
-/* ---------- 4. Calculator ---------- */
-updateCalculator = function () {
-  const g = id => document.getElementById(id);
-  const age = +g('calc-age').value, w = +g('calc-weight').value, h = +g('calc-height').value, act = +g('calc-activity').value, goal = g('calc-goal').value;
-  if (![age, w, h, act].every(Number.isFinite) || age <= 0 || w <= 0 || h <= 0) return;
-  const u = { en: [' yrs', ' kg', ' cm'], fr: [' ans', ' kg', ' cm'], ar: [' سنة', ' كجم', ' سم'] }[currentLanguage];
-  g('calc-age-val').textContent = age + u[0]; g('calc-weight-val').textContent = w + u[1]; g('calc-height-val').textContent = h + u[2];
-  const tdee = Math.round((10 * w + 6.25 * h - 5 * age + (currentGender === 'male' ? 5 : -161)) * act);
-  let t = tdee;
-  if (goal === 'shred') t = tdee - Math.min(500, Math.round(tdee * 0.2));
-  if (goal === 'bulk') t = tdee + 300;
-  t = Math.max(currentGender === 'male' ? 1500 : 1200, t);
-  const ratio = w > 100 ? 2 : 2.2, p = Math.round(w * ratio);
-  const f = Math.max(Math.round(t * 0.25 / 9), Math.round(w * 0.6));
-  const c = Math.max(0, Math.round((t - p * 4 - f * 9) / 4)), n = x => x.toLocaleString(currentLanguage === 'fr' ? 'fr-FR' : currentLanguage === 'ar' ? 'ar' : 'en-US');
-  g('res-tdee').textContent = n(tdee); g('res-target').textContent = n(t);
-  g('res-protein').textContent = p + 'g'; g('res-split').textContent = c + 'g / ' + f + 'g';
-  const lbl = g('res-protein').nextElementSibling; if (lbl) lbl.textContent = '~' + ratio + 'g/kg';
-};
-
-/* ---------- 5. WhatsApp: translated values, always-visible fallback, tracking ---------- */
-openWhatsApp = function (message) {
-  let msg = message;
-  if (currentLanguage !== 'en') $$('#app-program option, #app-goal option, #app-exp option').forEach(o => { if (o.value) msg = msg.split(o.value).join(o.textContent.trim()); });
-  currentReportText = msg;
-  const url = 'https://wa.me/' + COACH_PHONE + '?text=' + encodeURIComponent(msg);
-  const w = window.open(url, '_blank'); try { if (w) w.opener = null; } catch (e) {}
-  $('#fx-wa-link').href = url; waBar.hidden = false;
-  clearTimeout(openWhatsApp.t); openWhatsApp.t = setTimeout(() => { waBar.hidden = true; }, 20000);
-  showToast(T('t_open'), 'success');
-  try { if (window.mcAnalyticsAllowed) gtag('event', 'generate_lead', { method: 'whatsapp' }); } catch (e) {}
-};
-
-/* ---------- 6. Modals: inert when closed, focus trap + return, backdrop click ---------- */
-const modals = [$('#app-modal'), $('#bank-modal')]; let lastFocus = null;
-modals.forEach(m => { m.inert = true; m.addEventListener('mousedown', e => { if (e.target === m) hide(m); }); });
-function show(m) {
-  lastFocus = document.activeElement; m.inert = false; m.setAttribute('aria-hidden', 'false');
-  m.classList.remove('opacity-0', 'pointer-events-none'); requestAnimationFrame(() => m.classList.add('modal-visible'));
-  document.body.classList.add('overflow-hidden');
-  const first = m.querySelector('input:not([type=radio]):not([type=checkbox]),select,textarea') || m.querySelector('button');
-  setTimeout(() => first && first.focus(), 60);
-}
-function hide(m) {
-  if (m.inert) return;
-  m.classList.remove('modal-visible'); m.classList.add('opacity-0', 'pointer-events-none'); m.inert = true; m.setAttribute('aria-hidden', 'true');
-  if (modals.every(x => x.inert)) document.body.classList.remove('overflow-hidden');
-  if (lastFocus && lastFocus.focus) lastFocus.focus();
-}
-openModal = () => show(modals[0]); closeModal = () => hide(modals[0]);
-openBankDetails = () => show(modals[1]); closeBankModal = () => hide(modals[1]);
-document.addEventListener('keydown', e => {
-  if (e.key !== 'Tab') return;
-  const m = modals.find(x => !x.inert); if (!m) return;
-  const f = $$('a[href],button,input,select,textarea', m).filter(x => !x.disabled && x.offsetParent !== null || x.classList.contains('sr-only'));
-  if (!f.length) return;
-  const a = f[0], z = f[f.length - 1];
-  if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
-  else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
-});
-
-/* ---------- 7. Mobile menu + motion polish ---------- */
-matchMedia('(min-width:768px)').addEventListener('change', e => e.matches && toggleMobileMenu(true));
-document.addEventListener('click', e => { const m = $('#mobile-menu'); if (m && !m.classList.contains('hidden') && !e.target.closest('header')) toggleMobileMenu(true); });
-document.addEventListener('DOMContentLoaded', () => {
-  if (!('IntersectionObserver' in window)) return;
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -45px 0px' });
-  $$('.motion-reveal').forEach(el => {
-    if (el.getBoundingClientRect().height > innerHeight * 0.8) io.observe(el); /* tall sections never reached the 12% threshold on phones */
-    el.addEventListener('transitionend', ev => { if (ev.target === el && ev.propertyName === 'opacity') delete el.dataset.motionDelay; });
-  });
-});
-})();
-</script>
-
-<style id="fx-anim">
-html{scroll-padding-top:6rem}
-.fx-ribbon{display:flex;align-items:center;justify-content:center;gap:.6rem;padding:.55rem 1rem;background:linear-gradient(90deg,#d97706,#f59e0b,#fbbf24,#f59e0b,#d97706);background-size:200% 100%;color:#0d0d0d;font:800 .72rem/1.2 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-align:center;text-decoration:none}
-.fx-dot{width:.5rem;height:.5rem;border-radius:50%;background:#0d0d0d;display:inline-block;flex:none}
-.fx-badge{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .9rem;border-radius:999px;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.5);color:#fbbf24;font:800 .7rem Montserrat,sans-serif;letter-spacing:.12em}
-.fx-badge .fx-dot{background:#f59e0b;box-shadow:0 0 0 0 rgba(245,158,11,.7)}
-@property --fx-a{syntax:'<angle>';inherits:false;initial-value:0deg}
-.fx-free{font-size:4.5rem;line-height:1;background:linear-gradient(90deg,#fbbf24,#f59e0b,#fde68a,#f59e0b,#fbbf24);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
-.fx-spot{width:1.1rem;height:1.1rem;border-radius:50%;border:2px solid rgba(245,158,11,.5)}.fx-spot.on{background:#f59e0b;box-shadow:0 0 14px rgba(245,158,11,.8)}
-#fx-prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:70;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#d97706,#fbbf24)}
-[dir=rtl] #fx-prog{transform-origin:100% 50%}
-header.fx-scrolled{background:rgba(13,13,13,.92);box-shadow:0 12px 40px rgba(0,0,0,.55)}
-header{transition:background .4s ease,box-shadow .4s ease}
-header nav a{position:relative}header nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:#f59e0b;transform:scaleX(0);transform-origin:0 50%;transition:transform .35s cubic-bezier(.16,1,.3,1)}header nav a:hover::after{transform:scaleX(1)}
-section .glass-card,section .glass-card-amber{position:relative}
-section .glass-card::before,section .glass-card-amber::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(245,158,11,.16),transparent 60%)}
-section .glass-card:hover::before,section .glass-card-amber:hover::before{opacity:1}
-section .glass-card:hover{border-color:rgba(245,158,11,.35)}
-button.bg-amberGlow,a.bg-amberGlow{position:relative;overflow:hidden}
-button.bg-amberGlow::after,a.bg-amberGlow::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s cubic-bezier(.16,1,.3,1);pointer-events:none}
-button.bg-amberGlow:hover::after,a.bg-amberGlow:hover::after{left:130%}
-.fx-rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);pointer-events:none;animation:fxRip .7s ease-out forwards}
-.fx-orb{position:absolute;border-radius:50%;filter:blur(110px);pointer-events:none;background:rgba(245,158,11,.12)}
-@keyframes fxRip{to{transform:scale(1);opacity:0}}
-@keyframes fxUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes fxShine{to{background-position:200% 0}}
-@keyframes fxSpin{to{--fx-a:360deg}}
-@keyframes fxPulse{0%{box-shadow:0 0 0 0 rgba(245,158,11,.7)}100%{box-shadow:0 0 0 10px rgba(245,158,11,0)}}
-@keyframes fxFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-30px)}}
-@keyframes fxPop{0%{transform:scale(1)}40%{transform:scale(1.12);color:#fbbf24}100%{transform:scale(1)}}
-@keyframes fxIn{from{opacity:0}to{opacity:1}}
-@media (prefers-reduced-motion:no-preference){
-body{animation:fxIn .8s ease both}
-.fx-ribbon{animation:fxShine 6s linear infinite}
-.fx-free,[data-i18n=hero_title_2]{animation:fxShine 5s linear infinite}
-[data-i18n=hero_title_2]{background-image:linear-gradient(90deg,#fbbf24,#f59e0b,#fde68a,#f59e0b,#fbbf24)!important;background-size:200% 100%}
-.fx-badge .fx-dot{animation:fxPulse 1.6s ease-out infinite}
-.fx-up{animation:fxUp .9s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--d,0s)}
-.fx-orb{animation:fxFloat 14s ease-in-out infinite}
-.fx-pop{animation:fxPop .45s ease}
-}
-</style>
-<script>
-(() => {
-'use strict';
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const T=k=>translations[currentLanguage]?.[k]||translations.en[k]||'';
-
-
-/* Application form options */
-const sel=$('#app-program');
-const addPlaceholder = (select, key) => {
-  const option = new Option('', '');
-  option.disabled = true;
-  option.selected = true;
-  option.setAttribute('data-i18n', key);
-  select.prepend(option);
-};
-addPlaceholder(sel, 'p_choose');
-addPlaceholder($('#app-goal'), 'choose_goal');
-addPlaceholder($('#app-exp'), 'choose_experience');
-sel.value = '';
-
-/* smooth FAQ */
-const _tf=toggleFaq;toggleFaq=function(n){_tf(n);const a=$('#faq-ans-'+n);if(!RM&&a&&!a.classList.contains('hidden'))a.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],{duration:350,easing:'cubic-bezier(.16,1,.3,1)'});};
-
-if(RM)return;
-/* hero: staggered entrance + floating orbs */
-const hero=$('section');
-if(hero){['bottom-10 left-[8%] w-72 h-72','top-10 right-[6%] w-80 h-80'].forEach((c,i)=>{const d=document.createElement('div');d.className='fx-orb '+c+' absolute';d.style.animationDelay=(i*-6)+'s';hero.prepend(d);});
- $$('.max-w-7xl > *',hero).forEach((el,i)=>{el.classList.add('fx-up');el.style.setProperty('--d',(0.1+i*0.12)+'s');});}
-/* scroll progress, header state, parallax */
-const bar=document.createElement('div');bar.id='fx-prog';document.body.append(bar);
-const hd=$('header'),orbs=$$('.fx-orb');let tick=false;
-const onScroll=()=>{tick=false;const y=scrollY,m=document.documentElement.scrollHeight-innerHeight;
- bar.style.transform='scaleX('+(m>0?y/m:0)+')';hd.classList.toggle('fx-scrolled',y>20);
- orbs.forEach((e,i)=>{e.style.marginTop=(y*(i?-.08:.12))+'px';});};
-addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll);}},{passive:true});onScroll();
-/* card spotlight + button ripple */
-document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('section .glass-card,section .glass-card-amber');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');},{passive:true});
-document.addEventListener('pointerdown',e=>{const b=e.target.closest&&e.target.closest('button.bg-amberGlow,a.bg-amberGlow');if(!b)return;const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height)*2,d=document.createElement('span');d.className='fx-rip';d.style.cssText='width:'+s+'px;height:'+s+'px;left:'+(e.clientX-r.left-s/2)+'px;top:'+(e.clientY-r.top-s/2)+'px';b.append(d);setTimeout(()=>d.remove(),700);});
-/* count-up stats */
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const el=en.target,m=el.textContent.match(/^(\d+)(.*)$/);if(!m)return;const to=+m[1],t0=performance.now();
- const step=t=>{const p=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v+m[2];if(p<1)requestAnimationFrame(step);};requestAnimationFrame(step);}),{threshold:.6});
-$$('.font-extrabold.text-3xl.text-amberGlow').forEach(e=>io.observe(e));
-/* calculator results pop when they change */
-const mo=new MutationObserver(ms=>ms.forEach(m=>{const e=m.target.nodeType===3?m.target.parentElement:m.target;e.classList.remove('fx-pop');void e.offsetWidth;e.classList.add('fx-pop');}));
-['res-tdee','res-target','res-protein','res-split'].forEach(id=>mo.observe(document.getElementById(id),{childList:true,characterData:true,subtree:true}));
-})();
+function ckSet(v){try{localStorage.setItem('mc-ck',v)}catch(e){}try{gtag('consent','update',{analytics_storage:v})}catch(e){}$('#ck').hidden=true}
+$$('.gb button').forEach(b=>b.onclick=()=>{gender=b.dataset.g;$$('.gb button').forEach(x=>x.classList.toggle('on',x===b));calc()});
+['ag','wt','ht'].forEach(i=>$('#'+i).addEventListener('input',calc));$('#gl').onchange=$('#ac').onchange=calc;
+$$('.lg button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let sv=null,ck=null;try{sv=localStorage.getItem('mc-lang');ck=localStorage.getItem('mc-ck')}catch(e){}
+if(ck==='granted'||ck==='denied')ckSet(ck);else $('#ck').hidden=false;
+const nl=(navigator.language||'en').slice(0,2);
+setLang(L[sv]?sv:L[nl]?nl:'en');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.1});
+$$('.r').forEach(e=>io.observe(e));
 </script>
 </body>
 </html>
